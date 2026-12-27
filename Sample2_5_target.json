@@ -1,0 +1,244 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE323098995478J8",
+      "partyId": "P_26DE323098995478J8",
+      "sequenceNum": 1,
+      "transactionId": "26DE323098995478J8_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-27T15:38:26.3129679Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "shipmentId": "26DE323098995478J8",
+        "plant": "060",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "grossWeight": 277,
+          "dispatchCountry": "TR",
+          "countryDestination": "DE",
+          "customsDate": "2026-11-04T00:00:00.000Z",
+          "period": "202611",
+          "declType": {
+            "type1": "T1"
+          },
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "OS91KD / OS91KD",
+            "motCountry": "NL",
+            "motVehicle": "OS91KD / OS91KD"
+          },
+          "motInland": {
+            "motMode": "3",
+            "meansOfTransport": "OS91KD / OS91KD",
+            "motVehicle": "OS91KD / OS91KD"
+          },
+          "customsOfficeOfDestination": "DE006653",
+          "departurePlace": "G036",
+          "destinationPlace": "DE",
+          "carrierNumber": "KRONE FLEET NEDERLAND BV",
+          "containerIndicator": "1",
+          "container": {
+            "containerNumber": "OS91KD / OS91KD"
+          }
+        },
+        "partners": {
+          "partner": [
+            {
+              "partnerRole": "Consignor",
+              "partnerAddress": {
+                "addrName": [
+                  "GATES ENDUSTRIYEL METAL KAUCUK SAN"
+                ],
+                "addrStreet": "EGE SERBEST ZONESI ZAFER SB MAH 1",
+                "addrZip": "35410",
+                "addrLoc": "IZMIR",
+                "addrCtry": "TR",
+                "addrTin": "3890784026"
+              }
+            },
+            {
+              "partnerRole": "Consignee",
+              "partnerAddress": {
+                "addrName": [
+                  "DAIMLER TRUCK AG"
+                ],
+                "addrStreet": "MERCEDES STR 1 1",
+                "addrZip": "76744",
+                "addrLoc": "WORTH AM RHEIN",
+                "addrCtry": "DE",
+                "addrTin": "DE2261499"
+              }
+            },
+            {
+              "partnerRole": "Carrier",
+              "partnerInfo": "KRONE FLEET NEDERLAND BV",
+              "partnerAddress": {
+                "addrStreet": "BUNSCHOTENWEG 10",
+                "addrLoc": "ROTTERDAM",
+                "addrCtry": "NL"
+              }
+            }
+          ]
+        },
+        "guarantees": {
+          "guarantee": [
+            {
+              "guaranteeType": "3",
+              "guaranteeReference": "21DE0000000081910"
+            }
+          ]
+        },
+        "documents": {
+          "document": [
+            {
+              "docNo": "N380-EA02026000003235",
+              "docType": "N380"
+            },
+            {
+              "docNo": "J1359681",
+              "docType": "N018"
+            }
+          ]
+        }
+      },
+      "invoice": [
+        {
+          "invoiceDate": "2026-10-22T00:00:00.000Z",
+          "invoiceNumber": "EA02026000003235",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "invoiceValue": 2493.4,
+            "invoiceCurrency": "EUR",
+            "grossWeight": 277,
+            "netWeight": 209.56,
+            "packageCount": 1,
+            "deliveryTerms": {
+              "code": "FCA",
+              "text": "Gaziemir/Izmir"
+            },
+            "supplier": {
+              "addrName": [
+                "Gates Endüstriyel Metal Kauçuk Sanayi ve Ticaret A.Ş."
+              ],
+              "addrNo": "15384324",
+              "addrTin": "3890784026",
+              "addrCtry": "TR",
+              "addrLoc": "Izmir",
+              "addrZip": "35410"
+            },
+            "seller": {
+              "addrName": [
+                "Gates Endüstriyel Metal Kauçuk Sanayi ve Ticaret A.Ş."
+              ],
+              "addrNo": "15384324",
+              "addrTin": "3890784026",
+              "addrCtry": "TR",
+              "addrLoc": "Izmir",
+              "addrZip": "35410"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4722000370",
+                  "partDescription": "DAI A4722000370 *Wörth",
+                  "tariffCode": {
+                    "hsCode": "848350800012"
+                  }
+                },
+                "quantity": 130,
+                "quantityUom": "Adet",
+                "netWeight": 209.56,
+                "grossWeight": 277,
+                "price": 19.18,
+                "lineValue": 2493.4,
+                "countryOfOrigin": "TR",
+                "deliveryNote": "0080191167",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "26DE323098995478J8",
+                      "docDate": "2026-11-04T00:00:00.000Z",
+                      "docType": "T1",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "N380-EA02026000003235",
+                      "docType": "N380",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "N018-J1359681",
+                      "docType": "N018",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0018165424",
+                      "docDate": "2026-10-23T00:00:00.000Z",
+                      "docType": "CMR",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "J1359681",
+                      "docDate": "2026-10-23T00:00:00.000Z",
+                      "docType": "A.TR",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "partners": {
+            "partner": [
+              {
+                "partnerRole": "Consignor",
+                "partnerAddress": {
+                  "addrName": [
+                    "GATES ENDUSTRIYEL METAL KAUCUK SAN"
+                  ],
+                  "addrStreet": "EGE SERBEST ZONESI ZAFER SB MAH 1",
+                  "addrZip": "35410",
+                  "addrLoc": "IZMIR",
+                  "addrCtry": "TR",
+                  "addrTin": "3890784026"
+                }
+              },
+              {
+                "partnerRole": "Consignee",
+                "partnerAddress": {
+                  "addrName": [
+                    "DAIMLER TRUCK AG"
+                  ],
+                  "addrStreet": "MERCEDES STR 1 1",
+                  "addrZip": "76744",
+                  "addrLoc": "WORTH AM RHEIN",
+                  "addrCtry": "DE",
+                  "addrTin": "DE2261499"
+                }
+              },
+              {
+                "partnerRole": "Carrier",
+                "partnerInfo": "KRONE FLEET NEDERLAND BV",
+                "partnerAddress": {
+                  "addrStreet": "BUNSCHOTENWEG 10",
+                  "addrLoc": "ROTTERDAM",
+                  "addrCtry": "NL"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
