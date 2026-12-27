@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T19:15:45.5071256Z",
+      "dateTime": "2026-12-27T19:48:51.9348565Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -23,24 +23,11 @@
           "dispatchCountry": "KR",
           "countryDestination": "DE",
           "destinationRegion": "07",
-          "containerIndicator": "1",
           "customsDate": "2026-11-16T00:00:00.000Z",
           "period": "202611",
-          "motBorder": {
-            "meansOfTransport": "02",
-            "meansOfTransportDescription": "REN JIAN 15 614S",
-            "motMode": "1"
-          },
-          "motInland": {
-            "motMode": "3"
-          },
+          "containerIndicator": "1",
           "container": {
-            "containerIndicator": "1",
             "containerNumber": "MRKU2596340"
-          },
-          "freight": {
-            "frtAmount": 0,
-            "frtCurrency": "KRW"
           }
         }
       },
@@ -58,10 +45,12 @@
             },
             "grossWeight": 352,
             "netWeight": 264,
-            "seller": {
+            "billOfLading": "PLIHQ4H40600",
+            "containerNumber": "MRKU2596340",
+            "supplier": {
               "addrNo": "18579094"
             },
-            "supplier": {
+            "seller": {
               "addrNo": "18579094"
             }
           },
@@ -69,20 +58,20 @@
             "line": [
               {
                 "lineNumber": 1,
-                "lineValue": 2336973.6,
-                "price": 19474.78,
+                "deliveryNote": "10471717",
                 "quantity": 120,
                 "quantityUom": "ST",
-                "deliveryNote": "10471717",
+                "price": 19474.78,
+                "lineValue": 2336973.6,
                 "grossWeight": 352,
                 "netWeight": 264,
                 "countryOfOrigin": "KR",
                 "prefCountryOfOrigin": "KR",
                 "item": {
                   "partNumber": "A9603120958",
-                  "partDescription": "Konsole",
+                  "partDescription": "Console",
                   "tariffCode": {
-                    "hsCode": "870829"
+                    "hsCode": "87089997"
                   }
                 },
                 "documents": {
