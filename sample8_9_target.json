@@ -11,45 +11,46 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T19:18:28.0878413Z",
+      "dateTime": "2026-12-27T19:52:49.7759555Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
       "shipment": {
         "shipmentId": "26GB000060YRGTEPJ0",
         "shipmentHead": {
-          "customsDate": "2026-11-14T00:00:00.000Z",
-          "period": "202611",
           "shipmentType": "E",
           "grossWeight": 8816,
           "dispatchCountry": "GB",
           "countryDestination": "DE",
           "destinationRegion": "07",
-          "containerIndicator": "0",
+          "customsDate": "2026-11-14T00:00:00.000Z",
+          "period": "202611",
+          "shipmentHead": {},
           "motBorder": {
             "motMode": "3",
-            "meansOfTransport": "01",
+            "motVehicle": "FAV",
             "motCountry": "GB"
           },
           "motInland": {
             "motMode": "3"
-          }
+          },
+          "containerIndicator": "0"
         }
       },
       "invoice": [
         {
-          "invoiceNumber": "10001826",
           "invoiceDate": "2026-11-05T00:00:00.000Z",
+          "invoiceNumber": "10001826",
           "invoiceHead": {
-            "invoiceType": "I",
-            "invoiceCurrency": "EUR",
-            "invoiceValue": 27719.62,
-            "grossWeight": 8568,
-            "netWeight": 5492,
             "deliveryTerms": {
               "code": "FCA",
               "desc": "WELLINGBOROUGH"
-            }
+            },
+            "grossWeight": 8568,
+            "invoiceCurrency": "EUR",
+            "invoiceType": "I",
+            "invoiceValue": 27719.62,
+            "netWeight": 5492
           },
           "invoiceLines": {
             "line": [
@@ -62,10 +63,11 @@
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "IN",
                 "quantity": 36,
+                "quantityUom": "ST",
                 "price": 157.76,
                 "lineValue": 5679.36,
-                "countryOfOrigin": "IN",
                 "netWeight": 1303.2
               },
               {
@@ -77,25 +79,27 @@
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "CN",
                 "quantity": 18,
+                "quantityUom": "ST",
                 "price": 206.77,
                 "lineValue": 3721.86,
-                "countryOfOrigin": "CN",
                 "netWeight": 658.8
               },
               {
                 "lineNumber": 3,
                 "item": {
                   "partNumber": "A9613257109",
-                  "partDescription": "HANGER ASSY LH 17.5” SFTP",
+                  "partDescription": "HANGER ASSY LH 17.5\" SFTP",
                   "tariffCode": {
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "IN",
                 "quantity": 5,
+                "quantityUom": "ST",
                 "price": 197.01,
                 "lineValue": 985.05,
-                "countryOfOrigin": "IN",
                 "netWeight": 174
               },
               {
@@ -107,10 +111,11 @@
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "IN",
                 "quantity": 36,
+                "quantityUom": "ST",
                 "price": 157.76,
                 "lineValue": 5679.36,
-                "countryOfOrigin": "IN",
                 "netWeight": 1303.2
               },
               {
@@ -122,25 +127,27 @@
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "CN",
                 "quantity": 18,
+                "quantityUom": "ST",
                 "price": 206.77,
                 "lineValue": 3721.86,
-                "countryOfOrigin": "CN",
                 "netWeight": 658.8
               },
               {
                 "lineNumber": 6,
                 "item": {
                   "partNumber": "A9613257209",
-                  "partDescription": "HANGER ASSY RH 17.5” SFTP",
+                  "partDescription": "HANGER ASSY RH 17.5\" SFTP",
                   "tariffCode": {
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "IN",
                 "quantity": 5,
+                "quantityUom": "ST",
                 "price": 197.01,
                 "lineValue": 985.05,
-                "countryOfOrigin": "IN",
                 "netWeight": 174
               },
               {
@@ -152,25 +159,27 @@
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "TR",
                 "quantity": 110,
+                "quantityUom": "ST",
                 "price": 25.6,
                 "lineValue": 2816,
-                "countryOfOrigin": "TR",
                 "netWeight": 583
               },
               {
                 "lineNumber": 8,
                 "item": {
                   "partNumber": "A9603200535",
-                  "partDescription": "AIRSPRING MTG ASSY HIGH",
+                  "partDescription": "AIR SPRING MTG ASSY HIGH",
                   "tariffCode": {
                     "hsCode": "87088099"
                   }
                 },
+                "countryOfOrigin": "TR",
                 "quantity": 32,
+                "quantityUom": "ST",
                 "price": 30.7,
                 "lineValue": 982.4,
-                "countryOfOrigin": "TR",
                 "netWeight": 204.8
               },
               {
@@ -182,10 +191,11 @@
                     "hsCode": "87088035"
                   }
                 },
+                "countryOfOrigin": "CZ",
                 "quantity": 48,
+                "quantityUom": "ST",
                 "price": 30.16,
                 "lineValue": 1447.68,
-                "countryOfOrigin": "CZ",
                 "netWeight": 192
               },
               {
@@ -197,18 +207,19 @@
                     "hsCode": "87088035"
                   }
                 },
+                "countryOfOrigin": "CZ",
                 "quantity": 60,
+                "quantityUom": "ST",
                 "price": 28.35,
                 "lineValue": 1701,
-                "countryOfOrigin": "CZ",
                 "netWeight": 240
               }
             ]
           }
         },
         {
-          "invoiceNumber": "10001824",
           "invoiceDate": "2026-11-05T00:00:00.000Z",
+          "invoiceNumber": "10001824",
           "invoiceHead": {
             "invoiceType": "I",
             "invoiceCurrency": "EUR",
@@ -218,20 +229,18 @@
             "deliveryTerms": {
               "code": "FCA",
               "desc": "WELLINGBOROUGH"
+            },
+            "supplier": {
+              "addrNo": "581262542000"
+            },
+            "seller": {
+              "addrNo": "581262542000"
             }
           },
           "invoiceLines": {
             "line": [
               {
                 "lineNumber": 1,
-                "lineValue": 1912,
-                "price": 19.12,
-                "quantity": 100,
-                "quantityUom": "ST",
-                "netWeight": 170,
-                "grossWeight": 248,
-                "countryOfOrigin": "IN",
-                "prefCountryOfOrigin": "GB",
                 "item": {
                   "partNumber": "A9603260978",
                   "partDescription": "DAMPER MOUNT MACHINING",
@@ -239,17 +248,14 @@
                     "hsCode": "87088099"
                   }
                 },
-                "documents": {
-                  "document": [
-                    {
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docNo": "UDW21001",
-                      "docDate": "2026-11-05T00:00:00.000Z",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
-                }
+                "countryOfOrigin": "IN",
+                "prefCountryOfOrigin": "GB",
+                "quantity": 100,
+                "quantityUom": "ST",
+                "price": 19.12,
+                "lineValue": 1912,
+                "netWeight": 170,
+                "grossWeight": 248
               }
             ]
           }
