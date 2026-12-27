@@ -11,36 +11,37 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T19:16:56.8787428Z",
+      "dateTime": "2026-12-27T19:51:23.1231992Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
       "shipment": {
         "shipmentId": "26GB000060NRVMQ7J7",
-        "plant": "60",
         "shipmentHead": {
           "shipmentType": "E",
           "grossWeight": 3285.6,
           "dispatchCountry": "GB",
           "countryDestination": "DE",
-          "customsDate": "2026-11-21T00:00:00.000Z",
+          "destinationRegion": "09",
+          "customsDate": "2026-11-11T00:00:00.000Z",
           "period": "202611",
           "containerIndicator": "0",
           "motBorder": {
-            "meansOfTransport": "01",
             "motMode": "3",
-            "motCountry": "GB"
+            "motVehicle": "KN9310K/KN213PE",
+            "motCountry": "GB",
+            "meansOfTransport": "01"
           },
           "motInland": {
-            "motMode": "3",
-            "motVehicle": "KN9310K / KN213PE"
+            "motMode": "3"
           }
-        }
+        },
+        "plant": "60"
       },
       "invoice": [
         {
-          "invoiceNumber": "355197",
           "invoiceDate": "2026-11-11T00:00:00.000Z",
+          "invoiceNumber": "355197",
           "invoiceHead": {
             "invoiceType": "I",
             "invoiceCurrency": "GBP",
@@ -56,21 +57,21 @@
             "line": [
               {
                 "lineNumber": 1,
+                "lineValue": 2964.6,
+                "price": 49.41,
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 873.6,
+                "grossWeight": 1227.6,
+                "countryOfOrigin": "GB",
+                "deliveryNote": "355197",
                 "item": {
-                  "partNumber": "A960-343-17-20",
+                  "partNumber": "A9603431720",
                   "partDescription": "CONSOLE UPR LH",
                   "tariffCode": {
                     "hsCode": "87089997"
                   }
                 },
-                "quantity": 60,
-                "quantityUom": "ST",
-                "price": 49.41,
-                "lineValue": 2964.6,
-                "netWeight": 873.6,
-                "grossWeight": 1227.6,
-                "countryOfOrigin": "GB",
-                "deliveryNote": "355197",
                 "documents": {
                   "document": [
                     {
@@ -85,49 +86,21 @@
               },
               {
                 "lineNumber": 2,
+                "lineValue": 4941,
+                "price": 49.41,
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 1468,
+                "grossWeight": 2058,
+                "countryOfOrigin": "GB",
+                "deliveryNote": "355197",
                 "item": {
-                  "partNumber": "A960-343-21-20",
+                  "partNumber": "A9603432120",
                   "partDescription": "CONSOLE UPR RH",
                   "tariffCode": {
                     "hsCode": "87089997"
                   }
                 },
-                "quantity": 100,
-                "quantityUom": "ST",
-                "price": 49.41,
-                "lineValue": 4941,
-                "netWeight": 1468,
-                "grossWeight": 2058,
-                "countryOfOrigin": "GB",
-                "deliveryNote": "355197",
-                "documents": {
-                  "document": [
-                    {
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docNo": "355197",
-                      "docDate": "2026-11-11T00:00:00.000Z",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
-                }
-              },
-              {
-                "lineNumber": 3,
-                "item": {
-                  "partNumber": "202032",
-                  "partDescription": "DAIMLER 202032 BIN",
-                  "tariffCode": {
-                    "hsCode": "87089997"
-                  }
-                },
-                "quantity": 8,
-                "quantityUom": "ST",
-                "price": 0,
-                "lineValue": 0,
-                "netWeight": 944,
-                "countryOfOrigin": "GB",
-                "deliveryNote": "355197",
                 "documents": {
                   "document": [
                     {
