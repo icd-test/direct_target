@@ -1,0 +1,1716 @@
+{
+  "file_name": "Sample4_6.pdf",
+  "model": "gpt-6-luna",
+  "pdf_detail_used": "high",
+  "stage1_status": "completed",
+  "summary": {
+    "pages": 6,
+    "documents": 5,
+    "invoice_docs_detected": 1,
+    "invoices_mapped": 1,
+    "has_invoice_docs": true,
+    "fields_extracted": 162,
+    "review_flags": 2,
+    "model_complete_claim": true
+  },
+  "errors": {
+    "shipment_error": "",
+    "invoice_errors": []
+  },
+  "token_usage": {
+    "total_input_tokens": 42390,
+    "total_output_tokens": 6408,
+    "total_reasoning_tokens": 77,
+    "total_tokens": 48798
+  },
+  "docs": [
+    {
+      "id": 1,
+      "type": "transit_accompanying_document",
+      "type_name": "Versandbegleitdokument (T1)",
+      "type_confidence": 99,
+      "type_evidence": "Title „EUROPÄISCHE UNION“ and transit form layout, MRN and T1 declaration",
+      "title": "Versandbegleitdokument",
+      "pages": [
+        1
+      ],
+      "fields": [
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 100,
+          "review": false
+        },
+        {
+          "key": "additional_declaration_type",
+          "label": "additional declaration type",
+          "value": "D",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "001 003",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "mrn",
+          "label": "mrn",
+          "value": "26DE585298911044J2",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "lrn",
+          "label": "lrn",
+          "value": "031126/TMT/DIVERSE",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "ucr",
+          "label": "ucr",
+          "value": "1056892",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Ruhweg 17, DE 67307 Göllheim",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_id",
+          "label": "consignor id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE247709053353656",
+          "value_en": null,
+          "confidence": 99,
+          "review": true
+        },
+        {
+          "key": "principal_name",
+          "label": "principal name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "principal_id",
+          "label": "principal id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "position_count",
+          "label": "position count",
+          "value": "7",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "16",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "security_indicator",
+          "label": "security indicator",
+          "value": "0",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "return_office",
+          "label": "return office",
+          "value": "DE005852, Bruchsal, 76689 Karlsdorf-Neuthard, Simon-Hegele Str. 3, Deutschland",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "loading_place",
+          "label": "loading place",
+          "value": "DE DE04",
+          "value_en": null,
+          "confidence": 90,
+          "review": false
+        },
+        {
+          "key": "goods_location",
+          "label": "goods location",
+          "value": "B Y DE04",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "transport_at_departure",
+          "label": "transport at departure",
+          "value": "[1] 30 RP LT 190; DE",
+          "value_en": null,
+          "confidence": 90,
+          "review": false
+        },
+        {
+          "key": "inland_transport_vehicle",
+          "label": "inland transport vehicle",
+          "value": "3",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_type",
+          "label": "supporting doc type",
+          "value": "N325",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_number",
+          "label": "supporting doc number",
+          "value": "1056892",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "guarantee_type",
+          "label": "guarantee type",
+          "value": "1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "guarantee_reference",
+          "label": "guarantee reference",
+          "value": "09DE0000000048594",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "security_not_valid_in",
+          "label": "security not valid in",
+          "value": "GE; MD; ME",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "authorisation",
+          "label": "authorisation",
+          "value": "C521 DEACR9300ZV000004",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "departure_office",
+          "label": "departure office",
+          "value": "DE005852",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_office",
+          "label": "destination office",
+          "value": "DE006653",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "dispatch_country",
+          "label": "dispatch country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_country",
+          "label": "destination country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "customs_date",
+          "label": "customs date",
+          "value": "09.11.2026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "control_result",
+          "label": "control result",
+          "value": "A3",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "seal_count",
+          "label": "seal count",
+          "value": "0",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        }
+      ],
+      "tables": [],
+      "text": null,
+      "text_en": null
+    },
+    {
+      "id": 2,
+      "type": "transit_item_list",
+      "type_name": "Liste der Positionen Versand",
+      "type_confidence": 99,
+      "type_evidence": "Title „LISTE DER POSITIONEN VERSAND“ and item-list form layout",
+      "title": "Liste der Positionen Versand",
+      "pages": [
+        2,
+        3
+      ],
+      "fields": [
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "mrn",
+          "label": "mrn",
+          "value": "26DE585298911044J2",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "002 003; 003 003",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Ruhweg 17, DE 67307 Göllheim",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_id",
+          "label": "consignor id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE247709053353656",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603505105",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Querlenker Artikel",
+          "value_en": "control arm item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "847,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "729,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "2",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "2",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603505405",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Querlenker Artikel",
+          "value_en": "control arm item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "1520",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "1284",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "3",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "3",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603501806",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Laengslenker Artikel",
+          "value_en": "longitudinal control arm item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "2268,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "1956,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "4",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "4",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603501706",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Querlenker Artikel",
+          "value_en": "control arm item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "807,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "687,6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "5",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "5",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603504605",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Querlenker (Wishbone) Artikel",
+          "value_en": "control arm (wishbone) item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "2712",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "2240",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "6",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9603504505",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Querlenker (Wishbone) Artikel",
+          "value_en": "control arm (wishbone) item",
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "1512",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "1200",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "7",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "declaration_item_number",
+          "label": "declaration item number",
+          "value": "7",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A9423260350",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "hier Lagerbuchse Stabilisator für Kfz",
+          "value_en": "stabilizer bushing for motor vehicle",
+          "confidence": 93,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "87088099",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hc_mass_kg",
+          "label": "hc mass kg",
+          "value": "10378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hi_mass_kg",
+          "label": "hi mass kg",
+          "value": "710,25",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "650,25",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Transit goods items",
+          "headers": [
+            "Declaration item number",
+            "Goods item number",
+            "Package count",
+            "Transport reference",
+            "Part description",
+            "Part number",
+            "HS code",
+            "Dispatch country",
+            "Destination country",
+            "HC mass (kg)",
+            "HI mass (kg)",
+            "Net mass (kg)"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "1",
+                "1",
+                "1",
+                "MR 1056892",
+                "hier Querlenker Artikel",
+                "A9603505105",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "847,6",
+                "729,6"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "2",
+                "2",
+                "2",
+                "MR 1056892",
+                "hier Querlenker Artikel",
+                "A9603505405",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "1520",
+                "1284"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "3",
+                "3",
+                "3",
+                "MR 1056892",
+                "hier Laengslenker Artikel",
+                "A9603501806",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "2268,6",
+                "1956,6"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "4",
+                "4",
+                "2",
+                "MR 1056892",
+                "hier Querlenker Artikel",
+                "A9603501706",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "807,6",
+                "687,6"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5",
+                "5",
+                "4",
+                "MR 1056892",
+                "hier Querlenker (Wishbone) Artikel",
+                "A9603504605",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "2712",
+                "2240"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "6",
+                "6",
+                "3",
+                "MR 1056892",
+                "hier Querlenker (Wishbone) Artikel",
+                "A9603504505",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "1512",
+                "1200"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "7",
+                "7",
+                "1",
+                "MR 1056892",
+                "hier Lagerbuchse Stabilisator für Kfz",
+                "A9423260350",
+                "87088099",
+                "DE",
+                "DE",
+                "10378,05",
+                "710,25",
+                "650,25"
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": null,
+      "text_en": null
+    },
+    {
+      "id": 3,
+      "type": "forwarding_order",
+      "type_name": "Speditionsauftrag",
+      "type_confidence": 99,
+      "type_evidence": "Title „SPEDITIONS AUFTRAG“",
+      "title": "Speditionsauftrag",
+      "pages": [
+        4
+      ],
+      "fields": [
+        {
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "15322704_B",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "Sonima GmbH",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Goodyear Straße 1, 76661 Philippsburg",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "forwarder_number",
+          "label": "forwarder number",
+          "value": "17129339",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "forwarder_name",
+          "label": "forwarder name",
+          "value": "LGI Logistic Group International",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "forwarder_address",
+          "label": "forwarder address",
+          "value": "Hambrücker Landstr. 8, 68753 Waghäusel",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "contact_phone",
+          "label": "contact phone",
+          "value": "07254/9588-304/303/302",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "contact_fax",
+          "label": "contact fax",
+          "value": "Telefax -301",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "shipment_reference",
+          "label": "shipment reference",
+          "value": "81220763",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "barcode_unloading_code",
+          "label": "barcode unloading code",
+          "value": "534",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "barcode_gross_mass_kg",
+          "label": "barcode gross mass kg",
+          "value": "10378 kg",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "barcode_company_text",
+          "label": "barcode company text",
+          "value": "Sonima GmbH.PHILIPPSBU",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "delivery_address",
+          "label": "delivery address",
+          "value": "Daimler Truck AG, Mercedesstraße, ABS 534, Warenannahme / Tor 2 Leitstelle, 76742 Wörth",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "delivery_note_number",
+          "label": "delivery note number",
+          "value": "1056892",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "pickup_date",
+          "label": "pickup date",
+          "value": "02.11.2026 ab 11 Uhr",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "arrival_date",
+          "label": "arrival date",
+          "value": "03.11.2026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "16",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "packaging_code",
+          "label": "packaging code",
+          "value": "202071; 202032; 202072",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "10.378,05",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "delivery_instruction",
+          "label": "delivery instruction",
+          "value": "Zollgut; ACHTUNG ZOLLWARE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Packaging quantities",
+          "headers": [
+            "Quantity",
+            "Packaging code",
+            "Dimensions"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "3",
+                "202071",
+                "100x60x68"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "7",
+                "202032",
+                "120x100x100"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "6",
+                "202072",
+                "120x100x70"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "Summe 16",
+                null,
+                null
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": "Übernahmebestätigung des Fahrers: obige Sendung vollständig und in ordnungsgemäßem Zustand übernommen. Es gelten die Allgemeinen Deutschen Spediteurbedingungen (ADSp). Gerichtsstand ist der Firmensitz des Versandspediteurs.",
+      "text_en": "Driver’s takeover confirmation: The above shipment has been taken over complete and in proper condition. The German Freight Forwarders’ Standard Terms and Conditions (ADSp) apply. The place of jurisdiction is the registered office of the forwarding company."
+    },
+    {
+      "id": 4,
+      "type": "customs_handover_declaration",
+      "type_name": "Übergabebeleg/Verpflichtungserklärung für Zollgut",
+      "type_confidence": 99,
+      "type_evidence": "Title „Übergabebeleg/Verpflichtungserklärung für Zollgut“",
+      "title": "Übergabebeleg/Verpflichtungserklärung für Zollgut",
+      "pages": [
+        5
+      ],
+      "fields": [
+        {
+          "key": "mrn",
+          "label": "mrn",
+          "value": "26DE585298911044J2",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "lrn",
+          "label": "lrn",
+          "value": "031126/TMT/DIVERSE",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "SONIMA",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "consignor_id",
+          "label": "consignor id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "Ruhweg 17, DE 67307 Göllheim",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE247709053353",
+          "value_en": null,
+          "confidence": 93,
+          "review": true
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "Fasanenweg 10, DE 70771 Leinfelden-Echterdingen",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "position_count",
+          "label": "position count",
+          "value": "7",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "16",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "dispatch_country",
+          "label": "dispatch country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_country",
+          "label": "destination country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "means_of_transport_identifier",
+          "label": "means of transport identifier",
+          "value": "null",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "principal_name",
+          "label": "principal name",
+          "value": "SONIMA GmbH",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "principal_id",
+          "label": "principal id",
+          "value": "DE6177859",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "departure_office",
+          "label": "departure office",
+          "value": "DE005852 Zollamt Bruchsal",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_office",
+          "label": "destination office",
+          "value": "DE006653 Zollamt Germersheim",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "deadline_date",
+          "label": "deadline date",
+          "value": "09.11.2026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        }
+      ],
+      "tables": [],
+      "text": "Ich / Wir erkläre/n hiermit, dass mir/uns das Versandbegleitdokument (VBD), sowie die darin aufgeführten Waren übergeben wurden. Ich / Wir wurden aufgrund der o.g. Artikel informiert, dass ich/wir die Verpflichtung übernehme(n), die Ware innerhalb der auf dem VBD genannten Frist der Bestimmungszollstelle zu gestellen.",
+      "text_en": "I/we hereby declare that the transit accompanying document (VBD) and the goods listed therein have been handed over to me/us. I/we have been informed, based on the above articles, that I/we undertake to present the goods to the office of destination within the time limit stated on the VBD."
+    },
+    {
+      "id": 5,
+      "type": "proforma_invoice",
+      "type_name": "Proforma Invoice",
+      "type_confidence": 100,
+      "type_evidence": "Title explicitly says „Proforma Invoice“",
+      "title": "Proforma Invoice",
+      "pages": [
+        6
+      ],
+      "fields": [
+        {
+          "key": "document_date",
+          "label": "document date",
+          "value": "2026-10-30",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supplier_name",
+          "label": "supplier name",
+          "value": "BOGE RUBBER AND PLASTICS (ZHUZ",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "supplier_address",
+          "label": "supplier address",
+          "value": "58 Zone Liyu Industrial Park, 412007 Zhuzhou City, CN",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "15322704B",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supplier_tax_id",
+          "label": "supplier tax id",
+          "value": "CN00000000",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "buyer_name",
+          "label": "buyer name",
+          "value": "Daimler Truck AG",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "buyer_address",
+          "label": "buyer address",
+          "value": "Werk 060 HPC KT60, 76742 Wörth",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "buyer_id",
+          "label": "buyer id",
+          "value": "060",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "buyer_vat_id",
+          "label": "buyer vat id",
+          "value": "DE321281771",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "delivery_note_number",
+          "label": "delivery note number",
+          "value": "1056892",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "delivery_note_date",
+          "label": "delivery note date",
+          "value": "2026-10-30",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "incoterms_code",
+          "label": "incoterms code",
+          "value": "FCA",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "incoterms_place",
+          "label": "incoterms place",
+          "value": "Philippsburg",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "country_of_origin",
+          "label": "country of origin",
+          "value": "CN",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "total_amount",
+          "label": "total amount",
+          "value": "235.407,61",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "currency",
+          "label": "currency",
+          "value": "CNY",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "invoice_total",
+          "label": "invoice total",
+          "value": "235.407,61",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "bank",
+          "label": "bank",
+          "value": "Bank of China Ltd., Zhuzhou Branch",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "bank_account",
+          "label": "bank account",
+          "value": "608068000012",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "swift_code",
+          "label": "swift code",
+          "value": "BKCHCNBJ98C",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "payee",
+          "label": "payee",
+          "value": "BOGE Rubber And Plastics Zhuzhou Co.,Ltd",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Invoice items",
+          "headers": [
+            "Order number",
+            "Part number",
+            "HS code",
+            "Quantity",
+            "Unit price",
+            "Currency",
+            "VAT %",
+            "Line value",
+            "Line currency"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "5503074203",
+                "A9603505105",
+                null,
+                "24,0",
+                "774,38",
+                "CNY",
+                "0,0",
+                "18.585,12",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5503074206",
+                "A9603505405",
+                null,
+                "40,0",
+                "782,88",
+                "CNY",
+                "0,0",
+                "31.315,20",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5503077180",
+                "A9603501806",
+                null,
+                "180,0",
+                "290,91",
+                "CNY",
+                "0,0",
+                "52.363,80",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5503167160",
+                "A9603501706",
+                "87088099",
+                "72,0",
+                "304,14",
+                "CNY",
+                "0,0",
+                "21.898,08",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5503304350",
+                "A9603504605",
+                "87088099",
+                "112,0",
+                "554,68",
+                "CNY",
+                "0,0",
+                "62.124,16",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5503358196",
+                "A9603504505",
+                "87088099",
+                "60,0",
+                "545,80",
+                "CNY",
+                "0,0",
+                "32.748,00",
+                "CNY"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "5504026207",
+                "A9423260350",
+                "87088099",
+                "225,0",
+                "72,77",
+                "CNY",
+                "0,0",
+                "16.373,25",
+                "CNY"
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": null,
+      "text_en": null
+    }
+  ],
+  "conflicts": [
+    {
+      "refs": [
+        "1:consignee_id",
+        "4:consignee_id"
+      ],
+      "description": "Transit form shows consignee ID DE247709053353656; handover document prints the shorter ID DE247709053353."
+    }
+  ],
+  "observations": [
+    "Invoice line amounts sum to 235.407,61 CNY, matching the printed Total net and Total Due.",
+    "Forwarding-order barcode weight is rounded to 10378 kg; transit gross mass is 10378,05 kg."
+  ],
+  "missing": []
+}

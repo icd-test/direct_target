@@ -1,0 +1,1351 @@
+{
+  "file_name": "Sample2_5.pdf",
+  "model": "gpt-6-luna",
+  "pdf_detail_used": "high",
+  "stage1_status": "completed",
+  "summary": {
+    "pages": 5,
+    "documents": 5,
+    "invoice_docs_detected": 1,
+    "invoices_mapped": 1,
+    "has_invoice_docs": true,
+    "fields_extracted": 140,
+    "review_flags": 0,
+    "model_complete_claim": true
+  },
+  "errors": {
+    "shipment_error": "",
+    "invoice_errors": []
+  },
+  "token_usage": {
+    "total_input_tokens": 39422,
+    "total_output_tokens": 7914,
+    "total_reasoning_tokens": 508,
+    "total_tokens": 47336
+  },
+  "docs": [
+    {
+      "id": 1,
+      "type": "transit_accompanying_document",
+      "type_name": "Versandbegleitdokument / T1",
+      "type_confidence": 99,
+      "type_evidence": "Title/layout: EU transit accompanying document; procedure T1 and MRN shown.",
+      "title": "Versandbegleitdokument",
+      "pages": [
+        1
+      ],
+      "fields": [
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "mrn",
+          "label": "mrn",
+          "value": "26DE323098995478J8",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "document_date",
+          "label": "document date",
+          "value": "04.11.2026",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "additional_declaration_type",
+          "label": "additional declaration type",
+          "value": "S32 Other SCI",
+          "value_en": null,
+          "confidence": 84,
+          "review": false
+        },
+        {
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "001",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        },
+        {
+          "key": "item_count",
+          "label": "item count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "277,00",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "GATES ENDUSTRIYEL METAL KAUCUK SAN",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "EGE SERBEST BOLGESI ZAFER SB MAH 1 35410 IZMIR / TURKIYE",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "consignor_id",
+          "label": "consignor id",
+          "value": "3890784026",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK AG",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "MERCEDES STR 1 1 76744 WORTH AM RHEIN / GERMANY",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE2261499",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_country",
+          "label": "destination country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "dispatch_country",
+          "label": "dispatch country",
+          "value": "TR",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "inland_transport_vehicle",
+          "label": "inland transport vehicle",
+          "value": "OS91KD / OS91KD",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "border_transport_vehicle",
+          "label": "border transport vehicle",
+          "value": "OS91KD / OS91KD",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "border_transport_country",
+          "label": "border transport country",
+          "value": "NL",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "transport_at_departure",
+          "label": "transport at departure",
+          "value": "OS91KD / OS91KD",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "means_of_transport_identifier",
+          "label": "means of transport identifier",
+          "value": "OS91KD / OS91KD",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "loading_place",
+          "label": "loading place",
+          "value": "G036",
+          "value_en": null,
+          "confidence": 90,
+          "review": false
+        },
+        {
+          "key": "unloading_place",
+          "label": "unloading place",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 91,
+          "review": false
+        },
+        {
+          "key": "transit_countries",
+          "label": "transit countries",
+          "value": "DE,DE",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        },
+        {
+          "key": "principal_name",
+          "label": "principal name",
+          "value": "ZOLLMAX TRANSIT LOGISTIK GMBH",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "principal_address",
+          "label": "principal address",
+          "value": "Berliner Allee 59 40212 DUSSELDORF / GERMANY",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "guarantee_type",
+          "label": "guarantee type",
+          "value": "3",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        },
+        {
+          "key": "guarantee_reference",
+          "label": "guarantee reference",
+          "value": "21DE0000000081910",
+          "value_en": null,
+          "confidence": 85,
+          "review": false
+        },
+        {
+          "key": "security_not_valid_in",
+          "label": "security not valid in",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 83,
+          "review": false
+        },
+        {
+          "key": "destination_office",
+          "label": "destination office",
+          "value": "DE006653 Germersheim",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "departure_office",
+          "label": "departure office",
+          "value": "DE003230 Darmstadt",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "customs_date",
+          "label": "customs date",
+          "value": "2026-11-04 17:18:24+0300",
+          "value_en": null,
+          "confidence": 93,
+          "review": false
+        },
+        {
+          "key": "deadline",
+          "label": "deadline",
+          "value": "2026-11-18",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "carrier_name",
+          "label": "carrier name",
+          "value": "KRONE FLEET NEDERLAND BV",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "carrier_address",
+          "label": "carrier address",
+          "value": "BUNSCHOTENWEG 10 0000 ROTTERDAM/NETHERLANDS",
+          "value_en": null,
+          "confidence": 85,
+          "review": false
+        },
+        {
+          "key": "reference_number",
+          "label": "reference number",
+          "value": "ELL260009860",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "return_office",
+          "label": "return office",
+          "value": "DE003230 Darmstadt",
+          "value_en": null,
+          "confidence": 88,
+          "review": false
+        }
+      ],
+      "tables": [],
+      "text": null,
+      "text_en": null
+    },
+    {
+      "id": 2,
+      "type": "transit_item_list",
+      "type_name": "Liste der Warenpositionen – Versand/Sicherheit",
+      "type_confidence": 99,
+      "type_evidence": "Title: LISTE DER WARENPOSITIONEN – VERSAND/SICHERHEIT; item-list grid and MRN.",
+      "title": "Liste der Warenpositionen",
+      "pages": [
+        2
+      ],
+      "fields": [
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "mrn",
+          "label": "mrn",
+          "value": "26DE323098995478J8",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "form_numbers",
+          "label": "form numbers",
+          "value": "001 01",
+          "value_en": null,
+          "confidence": 85,
+          "review": false
+        },
+        {
+          "key": "goods_item_number",
+          "label": "goods item number",
+          "value": "1",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "package_type",
+          "label": "package type",
+          "value": "PK",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "TENSIONER",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "GATES ENDUSTRIYEL METAL KAUCUK SAN",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "EGE SERBEST BOLGESI ZAFER SB MAH 1 35410 IZMIR/TURKIYE",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK AG",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "MERCEDES STR 1 1 76744 WORTH AM RHEIN/GERMANY",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_number",
+          "label": "supporting doc number",
+          "value": "N380-EA02026000003235",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_type",
+          "label": "supporting doc type",
+          "value": "N380",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_number",
+          "label": "supporting doc number",
+          "value": "N018-J1359681",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "container_number",
+          "label": "container number",
+          "value": "OS91KD / OS91KD",
+          "value_en": null,
+          "confidence": 86,
+          "review": false
+        },
+        {
+          "key": "destination_country",
+          "label": "destination country",
+          "value": "DE",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "84835080",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "277,00",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "209,00",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "dispatch_country",
+          "label": "dispatch country",
+          "value": "TR",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "declaration_type",
+          "label": "declaration type",
+          "value": "T1",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Transit goods item",
+          "headers": [
+            "Item number",
+            "Packages and kind",
+            "Goods description",
+            "Supporting documents",
+            "Transport identifier",
+            "Destination country",
+            "HS code",
+            "Gross mass (kg)",
+            "Declaration type",
+            "Dispatch country",
+            "Net mass (kg)"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "1",
+                "1 PK",
+                "TENSIONER",
+                "N380-EA02026000003235; N018-J1359681",
+                "OS91KD / OS91KD",
+                "DE",
+                "84835080",
+                "277,00",
+                "T1",
+                "TR",
+                "209,00"
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": null,
+      "text_en": null
+    },
+    {
+      "id": 3,
+      "type": "cmr_consignment_note",
+      "type_name": "International Consignment Note (CMR)",
+      "type_confidence": 99,
+      "type_evidence": "Title and standard CMR consignment note layout.",
+      "title": "INTERNATIONAL CONSIGNMENT NOTE / ULUSLARARASI HAMULA SENEDI",
+      "pages": [
+        3
+      ],
+      "fields": [
+        {
+          "key": "consignor_name",
+          "label": "consignor name",
+          "value": "GATES ENDUSTRIYEL METAL KAUCUK SANAYI VE TICARET A.S.",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "consignor_address",
+          "label": "consignor address",
+          "value": "EGE SERBEST BÖLGESI ZAFER SB MAHALLESI YALÇIN YOLU NO 21, TR-35410 GAZIEMIR / IZMIR",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "3890784026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supplier_number",
+          "label": "supplier number",
+          "value": "15384324",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK AG",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "MERCEDES STR 1, DE-76744 WORTH AM RHEIN",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "consignee_id",
+          "label": "consignee id",
+          "value": "DE2261499",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "DE321281771",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "plant",
+          "label": "plant",
+          "value": "060",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "collection_place",
+          "label": "collection place",
+          "value": "TR-35410 GAZIEMIR / IZMIR",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "document_date",
+          "label": "document date",
+          "value": "23/10/2026",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "delivery_address",
+          "label": "delivery address",
+          "value": "DE-76742 WORTH – ABST 539 Wörth",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        },
+        {
+          "key": "carrier_name",
+          "label": "carrier name",
+          "value": "DFDS Lojistik A.Ş.",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "carrier_address",
+          "label": "carrier address",
+          "value": "ADIL MAHALLESI EKOL MIMAR SINAN SULTANBEYLI",
+          "value_en": null,
+          "confidence": 91,
+          "review": false
+        },
+        {
+          "key": "contact_phone",
+          "label": "contact phone",
+          "value": "+90 216 564 3000",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "website",
+          "label": "website",
+          "value": "dfds.com",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "email",
+          "label": "email",
+          "value": "info@turkiye.com",
+          "value_en": null,
+          "confidence": 91,
+          "review": false
+        },
+        {
+          "key": "shipment_reference",
+          "label": "shipment reference",
+          "value": "61399437",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "shipment_reference",
+          "label": "shipment reference",
+          "value": "349400342",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "forwarder_number",
+          "label": "forwarder number",
+          "value": "76018435",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "document_number",
+          "label": "document number",
+          "value": "0018165424",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "package_type",
+          "label": "package type",
+          "value": "Pallet",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "SPARE PARTS; TENSIONER (GERGI RULMANI)",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "848350800012",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "277.00",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "incoterms_code",
+          "label": "incoterms code",
+          "value": "FCA",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "freight_payment_terms",
+          "label": "freight payment terms",
+          "value": "Freight Collect",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "vehicle_plate",
+          "label": "vehicle plate",
+          "value": "34 EB 4667",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "seal_number",
+          "label": "seal number",
+          "value": "IG01451840",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Packages and goods",
+          "headers": [
+            "Marks and numbers",
+            "Number of packages",
+            "Packaging",
+            "Description of goods",
+            "HS code",
+            "Gross weight (kg)"
+          ],
+          "rows": [
+            {
+              "cells": [
+                null,
+                "1",
+                "Pallet",
+                "SPARE PARTS; TENSIONER (GERGI RULMANI)",
+                "848350800012",
+                "277.00"
+              ],
+              "review": false
+            }
+          ]
+        },
+        {
+          "title": "Equipment",
+          "headers": [
+            "Equipment",
+            "Quantity"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Spanzet",
+                "2"
+              ],
+              "review": false
+            },
+            {
+              "cells": [
+                "Spanbret",
+                "3"
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": "ACHTUNG ZOLLGUT! Douane / Dogana / Told / Carina / Customs. ACHTUNG – NICHT GEMEINSCHAFTSWARE. Ware wurde als ZOLLGUT übernommen. T-1 MRN: 26DE323098995478J8. Wurde ordnungsgemäß mit den allgemeinen Handelspapieren empfangen. Condition and nature of the goods and the content of the packages are as per sender's declaration.",
+      "text_en": "WARNING: Goods under customs control. WARNING – NON-COMMUNITY GOODS. The goods were taken over as goods under customs control. T1 MRN: 26DE323098995478J8. Received properly with the general commercial documents. The condition and nature of the goods and the contents of the packages are as declared by the sender."
+    },
+    {
+      "id": 4,
+      "type": "certificate_of_origin",
+      "type_name": "A.TR Movement Certificate",
+      "type_confidence": 99,
+      "type_evidence": "Title: DOLAŞIM BELGESİ (MOVEMENT CERTIFICATE); A.TR form and customs endorsement.",
+      "title": "DOLAŞIM BELGESİ (MOVEMENT CERTIFICATE) A.TR",
+      "pages": [
+        4
+      ],
+      "fields": [
+        {
+          "key": "document_number",
+          "label": "document number",
+          "value": "J 1359681",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "exporter_name",
+          "label": "exporter name",
+          "value": "GATES ENDUSTRIYEL METAL KAUCUK SANAYI VE TICARET A.S.",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "exporter_address",
+          "label": "exporter address",
+          "value": "EGE SERBEST BÖLGESI ZAFER SB MAHALLESI YALÇIN YOLU NO:21 GAZIEMIR/IZMIR TÜRKİYE",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "consignee_name",
+          "label": "consignee name",
+          "value": "DAIMLER TRUCK AG 060 ABL 539",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "consignee_address",
+          "label": "consignee address",
+          "value": "DAIMLERSTR. 1 - TOR 2 WOERTH AM RHEINLAND 76744 DE GERMANY",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        },
+        {
+          "key": "dispatch_country",
+          "label": "dispatch country",
+          "value": "TÜRKIYE",
+          "value_en": "Türkiye",
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "destination_country",
+          "label": "destination country",
+          "value": "GERMANY",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "means_of_transport",
+          "label": "means of transport",
+          "value": "BY TRUCK",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "package_type",
+          "label": "package type",
+          "value": "PCS",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "TENSIONER (GERGI RULMANI)",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "277 KG",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "document_date",
+          "label": "document date",
+          "value": "23/10/2026",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "supporting_doc_number",
+          "label": "supporting doc number",
+          "value": "J1359681",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        }
+      ],
+      "tables": [],
+      "text": "Aşağıda imzası bulunan ben, yukarıda belirtilen malların bu belgenin verilmesi için gerekli koşullara uygun olduğunu beyan ederim.",
+      "text_en": "I, the undersigned, declare that the goods described above meet the conditions required for the issue of this certificate."
+    },
+    {
+      "id": 5,
+      "type": "commercial_invoice",
+      "type_name": "e-Arşiv Fatura",
+      "type_confidence": 99,
+      "type_evidence": "Title/label: Invoice No and e-Arşiv invoice; not marked pro forma.",
+      "title": "e-Arşiv Fatura",
+      "pages": [
+        5
+      ],
+      "fields": [
+        {
+          "key": "company",
+          "label": "company",
+          "value": "Gates Endüstriyel Metal Kauçuk Sanayi ve Ticaret A.Ş.",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "supplier_id",
+          "label": "supplier id",
+          "value": "3890784026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "company_registry_number",
+          "label": "company registry number",
+          "value": "189919",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "company_registration_id",
+          "label": "company registration id",
+          "value": "389078402600018",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "contact_phone",
+          "label": "contact phone",
+          "value": "(232) 298 78 00",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "contact_fax",
+          "label": "contact fax",
+          "value": "(232) 298 78 01",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "email",
+          "label": "email",
+          "value": "pinar.bagdadlioglu@gates.com",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "buyer_name",
+          "label": "buyer name",
+          "value": "DAIMLER TRUCK AG",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "buyer_address",
+          "label": "buyer address",
+          "value": "WERK 060 HPC KT60 - / WOERTH Almanya",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "buyer_id",
+          "label": "buyer id",
+          "value": "2222222222",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "customer_number",
+          "label": "customer number",
+          "value": "D0050038866",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "delivery_address",
+          "label": "delivery address",
+          "value": "DAIMLER TRUCK AG 060 060 ABL. 539, DAIMLERSTR. 1 - TOR 2 - WOERTH AM RHEIN 76742 Rheinland-Pfalz Almanya",
+          "value_en": null,
+          "confidence": 94,
+          "review": false
+        },
+        {
+          "key": "document_number",
+          "label": "document number",
+          "value": "063fae11-d0dd-1fe1-b3c0-bc5185175901",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "invoice_number",
+          "label": "invoice number",
+          "value": "EA02026000003235",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "invoice_date",
+          "label": "invoice date",
+          "value": "22-10-2026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "order_number",
+          "label": "order number",
+          "value": "5503282810",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "sap_document_number",
+          "label": "sap document number",
+          "value": "5233002245",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "part_number",
+          "label": "part number",
+          "value": "A4722000370",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "part_description",
+          "label": "part description",
+          "value": "DAI A4722000370 *Wörth",
+          "value_en": null,
+          "confidence": 95,
+          "review": false
+        },
+        {
+          "key": "stock_code",
+          "label": "stock code",
+          "value": "772044840BW",
+          "value_en": null,
+          "confidence": 97,
+          "review": false
+        },
+        {
+          "key": "quantity",
+          "label": "quantity",
+          "value": "130",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "unit",
+          "label": "unit",
+          "value": "Adet",
+          "value_en": "pieces",
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "unit_price",
+          "label": "unit price",
+          "value": "19.1800 EUR",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "line_value",
+          "label": "line value",
+          "value": "2.493,4000 EUR",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "invoice_total",
+          "label": "invoice total",
+          "value": "2.493,4000 EUR",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "total_amount",
+          "label": "total amount",
+          "value": "2.493,4000 EUR",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "currency",
+          "label": "currency",
+          "value": "EUR",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "hs_code",
+          "label": "hs code",
+          "value": "848350800012",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "incoterms_code",
+          "label": "incoterms code",
+          "value": "FCA",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "incoterms_place",
+          "label": "incoterms place",
+          "value": "Gaziemir/Izmir",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "country_of_origin",
+          "label": "country of origin",
+          "value": "TR",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "vat_rate",
+          "label": "vat rate",
+          "value": "0%",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "net_mass_kg",
+          "label": "net mass kg",
+          "value": "209,560",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "gross_mass_kg",
+          "label": "gross mass kg",
+          "value": "277,000",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "package_count",
+          "label": "package count",
+          "value": "1",
+          "value_en": null,
+          "confidence": 98,
+          "review": false
+        },
+        {
+          "key": "due_date",
+          "label": "due date",
+          "value": "25.11.2026",
+          "value_en": null,
+          "confidence": 99,
+          "review": false
+        },
+        {
+          "key": "delivery_note_number",
+          "label": "delivery note number",
+          "value": "0080191167",
+          "value_en": null,
+          "confidence": 96,
+          "review": false
+        },
+        {
+          "key": "import_invoice_number",
+          "label": "import invoice number",
+          "value": "EA02026000003235",
+          "value_en": null,
+          "confidence": 92,
+          "review": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Invoice line",
+          "headers": [
+            "Line number",
+            "Customer item number",
+            "Description",
+            "Stock code",
+            "Quantity",
+            "Unit",
+            "Unit price",
+            "VAT amount",
+            "Line value",
+            "HS code"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "1",
+                "A4722000370",
+                "DAI A4722000370 *Wörth",
+                "772044840BW",
+                "130",
+                "Adet",
+                "19.1800 EUR",
+                "0,0000 EUR",
+                "2.493,4000 EUR",
+                "848350800012"
+              ],
+              "review": false
+            }
+          ]
+        }
+      ],
+      "text": "Vergi Muafiyet Nedeni: 235 - 16/1-c Transit ve Gümrük Antrepo Rejimleri ile Geçici Depolama ve Serbest Bölge Hükümlerinin Uygulandığı Malların Teslimi. İrsaliye yerine geçer. ONLY: TWO THOUSAND FOUR HUNDRED NINETY-THREE EURO FORTY CENT. HSBC bank account details: IBAN TR47 0012 3000 0203 3595 6000 03; SWIFT HSBCTRI X956; currency EUR. IBAN TR74 0012 3000 0203 3595 6000 02; SWIFT HSBCTRI X956; currency USD. IBAN TR04 0012 3000 0203 3595 6000 02; SWIFT HSBCTRI X956; currency TRY.",
+      "text_en": "Tax exemption reason: 235 – delivery of goods subject to transit and customs warehousing procedures, temporary storage and free-zone provisions. Serves in place of a delivery note. Amount in words: Two thousand four hundred ninety-three euros and forty cents."
+    }
+  ],
+  "conflicts": [],
+  "observations": [
+    "The transit item list and CMR show net mass 209,00 kg; the invoice states 209,560 kg.",
+    "The invoice unit price and quantity (19.1800 EUR × 130) give 2.493,4000 EUR, matching the stated line and invoice total.",
+    "The certificate number appears as J 1359681 / J1359681 in the certificate and as supporting-document reference N018-J1359681 on the transit item list."
+  ],
+  "missing": []
+}
