@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T18:54:24.3134924Z",
+      "dateTime": "2026-12-27T19:47:47.9746108Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -19,36 +19,33 @@
         "shipmentId": "26DE585298821939J0",
         "plant": "60",
         "shipmentHead": {
+          "shipmentType": "E",
           "customsDate": "2026-11-06T00:00:00.000Z",
           "period": "202611",
-          "shipmentType": "E",
           "grossWeight": 2373,
           "dispatchCountry": "DE",
           "countryDestination": "DE",
-          "destinationRegion": "07",
           "containerIndicator": "0",
-          "motInland": {
-            "meansOfTransport": "01",
-            "motMode": "3",
-            "motVehicle": "RP-LT-190"
-          },
           "motBorder": {
-            "meansOfTransport": "01",
             "motMode": "3",
-            "motVehicle": "RP-LT-190"
+            "motVehicle": "RP-LT-190",
+            "motCountry": "DE"
+          },
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "RP-LT-190",
+            "motCountry": "DE"
           }
         }
       },
       "invoice": [
         {
-          "invoiceNumber": "HUITONG-01055413",
           "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceNumber": "HUITONG-01055413",
           "invoiceHead": {
             "invoiceType": "P",
             "invoiceCurrency": "EUR",
             "invoiceValue": 6789.6,
-            "grossWeight": 2373,
-            "netWeight": 1449,
             "supplier": {
               "addrNo": "15138779"
             },
@@ -60,17 +57,30 @@
             "line": [
               {
                 "lineNumber": 1,
-                "deliveryNote": "1055413",
+                "orderPosition": 1,
+                "orderNumber": "5504637437",
                 "quantity": 90,
+                "quantityUom": "ST",
                 "price": 75.44,
                 "lineValue": 6789.6,
-                "countryOfOrigin": "CN",
+                "deliveryNote": "1055413",
                 "item": {
                   "partNumber": "A9603102039",
-                  "partDescription": "Stabilisatoren; Drehstabfedern für andere Aufhängungssysteme und Teile davon, nicht für die industrielle Montage bestimmt",
+                  "partDescription": "Stabilisatoren; Drehstabfedern für andere Aufhängesysteme und Teile davon, nicht für die industrielle Montage bestimmt",
                   "tariffCode": {
                     "hsCode": "87088055"
                   }
+                },
+                "countryOfOrigin": "CN",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docNo": "81219851",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
                 }
               }
             ]
