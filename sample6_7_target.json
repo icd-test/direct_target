@@ -1,0 +1,106 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE665399119267J3",
+      "partyId": "P_26DE665399119267J3",
+      "sequenceNum": 1,
+      "transactionId": "26DE665399119267J3_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-27T19:15:45.5071256Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "shipmentId": "26DE665399119267J3",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "grossWeight": 352,
+          "dispatchCountry": "KR",
+          "countryDestination": "DE",
+          "destinationRegion": "07",
+          "containerIndicator": "1",
+          "customsDate": "2026-11-16T00:00:00.000Z",
+          "period": "202611",
+          "motBorder": {
+            "meansOfTransport": "02",
+            "meansOfTransportDescription": "REN JIAN 15 614S",
+            "motMode": "1"
+          },
+          "motInland": {
+            "motMode": "3"
+          },
+          "container": {
+            "containerIndicator": "1",
+            "containerNumber": "MRKU2596340"
+          },
+          "freight": {
+            "frtAmount": 0,
+            "frtCurrency": "KRW"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "DAM260401-W03-03",
+          "invoiceDate": "2026-11-09T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "invoiceCurrency": "KRW",
+            "invoiceValue": 2336973.6,
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "GERMANY"
+            },
+            "grossWeight": 352,
+            "netWeight": 264,
+            "seller": {
+              "addrNo": "18579094"
+            },
+            "supplier": {
+              "addrNo": "18579094"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "lineValue": 2336973.6,
+                "price": 19474.78,
+                "quantity": 120,
+                "quantityUom": "ST",
+                "deliveryNote": "10471717",
+                "grossWeight": 352,
+                "netWeight": 264,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "item": {
+                  "partNumber": "A9603120958",
+                  "partDescription": "Konsole",
+                  "tariffCode": {
+                    "hsCode": "870829"
+                  }
+                },
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docNo": "PLIHQ4H40600",
+                      "docDate": "2026-04-04T00:00:00.000Z",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
