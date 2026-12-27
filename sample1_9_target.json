@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T19:06:13.2329294Z",
+      "dateTime": "2026-12-27T19:14:11.9248639Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -22,36 +22,34 @@
           "grossWeight": 507,
           "dispatchCountry": "DE",
           "countryDestination": "DE",
-          "destinationRegion": "07",
+          "destinationRegion": "09",
+          "containerIndicator": "0",
           "customsDate": "2026-11-04T00:00:00.000Z",
           "period": "202611",
-          "containerIndicator": "0",
           "motBorder": {
-            "meansOfTransport": "01",
             "motMode": "3",
+            "meansOfTransport": "01",
             "motCountry": "DE"
           },
           "motInland": {
-            "meansOfTransportDescription": "ME GR 58"
-          },
-          "departurePort": "DE002604",
-          "destinationPort": "DE005880"
+            "motMode": "3"
+          }
         }
       },
       "invoice": [
         {
-          "invoiceNumber": "9300079746",
           "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceNumber": "9300079746",
           "invoiceHead": {
             "invoiceType": "P",
             "invoiceCurrency": "USD",
             "invoiceValue": 16886.4,
-            "grossWeight": 507,
-            "netWeight": 326,
             "deliveryTerms": {
               "code": "FCA",
               "desc": "DUESSELDORF"
             },
+            "grossWeight": 507,
+            "netWeight": 326,
             "supplier": {
               "addrNo": "11229101"
             },
@@ -70,10 +68,53 @@
                 "grossWeight": 507,
                 "netWeight": 326,
                 "deliveryNote": "0099397980",
-                "countryOfOrigin": "Thailand",
                 "item": {
                   "partNumber": "754453",
-                  "partDescription": "LCD-Module fuer Navigationsgeraete und Radio",
+                  "partDescription": "3ACOOP TRUCK ICS2 BLACK A0454460303; LCD Module, Instrument Cluster Screen",
+                  "tariffCode": {
+                    "hsCode": "85249100"
+                  }
+                },
+                "countryOfOrigin": "Thailand"
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "9300079740",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "invoiceCurrency": "USD",
+            "invoiceValue": 23159.52,
+            "grossWeight": 507,
+            "netWeight": 326,
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "DUESSELDORF"
+            },
+            "supplier": {
+              "addrNo": "11229101"
+            },
+            "seller": {
+              "addrNo": "11229101"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "lineValue": 23159.52,
+                "quantity": 144,
+                "quantityUom": "ST",
+                "price": 160.83,
+                "grossWeight": 507,
+                "netWeight": 326,
+                "deliveryNote": "0099397978",
+                "countryOfOrigin": "Thailand",
+                "item": {
+                  "partNumber": "754451",
+                  "partDescription": "3ACOOS TRUCK CD BLACK A0454460222; LCD-Modul, Bildschirm fuer Kombiinstrument",
                   "tariffCode": {
                     "hsCode": "85249100"
                   }
@@ -83,84 +124,44 @@
           }
         },
         {
-          "invoiceDate": "2026-11-30T00:00:00.000Z",
-          "invoiceNumber": "9300079740",
-          "invoiceHead": {
-            "deliveryTerms": {
-              "code": "FCA",
-              "desc": "DUESSELDORF"
-            },
-            "invoiceCurrency": "USD",
-            "invoiceType": "P",
-            "invoiceValue": 23159.52,
-            "seller": {
-              "addrNo": "11229101"
-            },
-            "supplier": {
-              "addrNo": "11229101"
-            }
-          },
-          "invoiceLines": {
-            "line": [
-              {
-                "countryOfOrigin": "Thailand",
-                "deliveryNote": "0099397978",
-                "grossWeight": 507,
-                "hsCode": "85249100",
-                "item": {
-                  "partDescription": "3ACOOS TRUCK CD BLACK A0454460222; LCD-Modul, Bildschirm fuer Kombiinstrument",
-                  "partNumber": "754451",
-                  "tariffCode": {
-                    "hsCode": "85249100"
-                  }
-                },
-                "lineNumber": 1,
-                "lineValue": 23159.52,
-                "netWeight": 326,
-                "price": 160.83,
-                "quantity": 144,
-                "quantityUom": "ST"
-              }
-            ]
-          }
-        },
-        {
           "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceNumber": "9300079736",
           "invoiceHead": {
+            "invoiceType": "P",
+            "invoiceCurrency": "USD",
+            "invoiceValue": 15197.76,
+            "grossWeight": 507,
+            "netWeight": 326,
             "deliveryTerms": {
               "code": "FCA",
               "desc": "DUESSELDORF"
             },
-            "invoiceCurrency": "USD",
-            "invoiceType": "P",
-            "invoiceValue": 15197.76,
-            "seller": {
+            "supplier": {
               "addrNo": "11229101"
             },
-            "supplier": {
+            "seller": {
               "addrNo": "11229101"
             }
           },
           "invoiceLines": {
             "line": [
               {
-                "countryOfOrigin": "Thailand",
+                "lineNumber": 1,
                 "deliveryNote": "0099397981",
+                "quantity": 72,
+                "quantityUom": "ST",
+                "price": 211.08,
+                "lineValue": 15197.76,
                 "grossWeight": 507,
+                "netWeight": 326,
+                "countryOfOrigin": "Thailand",
                 "item": {
-                  "partDescription": "3ACOON TRUCK ICS2 CHROME A0454460403; LCD Module, Instrument Cluster Screen",
                   "partNumber": "754456",
+                  "partDescription": "LCD-Module fuer Navigationsgeraete und Radio",
                   "tariffCode": {
                     "hsCode": "85249100"
                   }
-                },
-                "lineNumber": 1,
-                "lineValue": 15197.76,
-                "netWeight": 326,
-                "price": 211.08,
-                "quantity": 72,
-                "quantityUom": "ST"
+                }
               }
             ]
           }
