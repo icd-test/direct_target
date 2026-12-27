@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T18:43:37.5931403Z",
+      "dateTime": "2026-12-27T19:44:03.2772376Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -20,27 +20,23 @@
         "plant": "60",
         "shipmentHead": {
           "shipmentType": "E",
-          "mrn": "26DE323098995478J8",
-          "customsDate": "2026-11-04T00:00:00.000Z",
-          "period": "202611",
           "grossWeight": 277,
           "dispatchCountry": "TR",
           "countryDestination": "DE",
           "destinationRegion": "07",
+          "customsDate": "2026-11-04T00:00:00.000Z",
+          "period": "202611",
           "containerIndicator": "0",
           "motBorder": {
-            "meansOfTransport": "01",
             "motMode": "3",
-            "motCountry": "NL",
-            "motVehicle": "OS91KD"
+            "motVehicle": "OS91KD",
+            "motCountry": "NL"
           },
           "motInland": {
-            "meansOfTransport": "01",
             "motMode": "3",
-            "motVehicle": "OS91KD"
-          },
-          "waybillNumber": "0018165424",
-          "waybillDate": "2026-10-23T00:00:00.000Z"
+            "motVehicle": "OS91KD",
+            "motCountry": "NL"
+          }
         }
       },
       "invoice": [
@@ -51,38 +47,40 @@
             "invoiceType": "I",
             "invoiceCurrency": "EUR",
             "invoiceValue": 2493.4,
-            "grossWeight": 277,
             "netWeight": 209.56,
+            "grossWeight": 277,
             "deliveryTerms": {
               "code": "FCA",
-              "desc": "GAZIEMIR / IZMIR"
+              "desc": "GAZIEMIR/IZMIR"
             },
             "supplier": {
-              "addrNo": "15384324"
+              "addrNo": "3890784026"
             },
             "seller": {
-              "addrNo": "15384324"
+              "addrNo": "3890784026"
             }
           },
           "invoiceLines": {
             "line": [
               {
                 "lineNumber": 1,
+                "lineValue": 2493.4,
+                "quantity": 130,
+                "quantityUom": "ST",
+                "price": 19.18,
+                "netWeight": 209.56,
+                "grossWeight": 277,
+                "deliveryNote": "0080191167",
+                "_package": {
+                  "packageCount": 1
+                },
                 "item": {
                   "partNumber": "A4722000370",
-                  "partDescription": "TENSIONER (GERGI RULMANI)",
+                  "partDescription": "TENSIONER",
                   "tariffCode": {
                     "hsCode": "848350800012"
                   }
                 },
-                "quantity": 130,
-                "quantityUom": "ST",
-                "price": 19.18,
-                "lineValue": 2493.4,
-                "countryOfOrigin": "TR",
-                "netWeight": 209.56,
-                "grossWeight": 277,
-                "deliveryNote": "0080191167",
                 "documents": {
                   "document": [
                     {
