@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-27T19:14:11.9248639Z",
+      "dateTime": "2026-12-27T19:50:21.3351004Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -19,27 +19,29 @@
         "shipmentId": "26DE260498861651J1",
         "shipmentHead": {
           "shipmentType": "E",
-          "grossWeight": 507,
           "dispatchCountry": "DE",
           "countryDestination": "DE",
           "destinationRegion": "09",
+          "grossWeight": 507,
           "containerIndicator": "0",
-          "customsDate": "2026-11-04T00:00:00.000Z",
-          "period": "202611",
           "motBorder": {
-            "motMode": "3",
             "meansOfTransport": "01",
-            "motCountry": "DE"
+            "motCountry": "DE",
+            "motVehicle": "ME GR 58"
           },
           "motInland": {
-            "motMode": "3"
-          }
-        }
+            "motMode": "3",
+            "motCountry": "DE"
+          },
+          "period": "202611",
+          "text": "T1; LRN MEE-0139662; UCR MEE-139662; deadline 04.11.2026; loading place DE KW07"
+        },
+        "plant": "60"
       },
       "invoice": [
         {
-          "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceNumber": "9300079746",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "P",
             "invoiceCurrency": "USD",
@@ -48,8 +50,6 @@
               "code": "FCA",
               "desc": "DUESSELDORF"
             },
-            "grossWeight": 507,
-            "netWeight": 326,
             "supplier": {
               "addrNo": "11229101"
             },
@@ -61,77 +61,78 @@
             "line": [
               {
                 "lineNumber": 1,
-                "lineValue": 16886.4,
-                "quantity": 80,
-                "quantityUom": "ST",
-                "price": 211.08,
-                "grossWeight": 507,
-                "netWeight": 326,
                 "deliveryNote": "0099397980",
                 "item": {
-                  "partNumber": "754453",
-                  "partDescription": "3ACOOP TRUCK ICS2 BLACK A0454460303; LCD Module, Instrument Cluster Screen",
+                  "partNumber": "A0454460303",
+                  "partDescription": "LCD Module, Instrument Cluster Screen",
                   "tariffCode": {
                     "hsCode": "85249100"
                   }
                 },
-                "countryOfOrigin": "Thailand"
+                "quantity": 80,
+                "quantityUom": "ST",
+                "price": 211.08,
+                "lineValue": 16886.4,
+                "countryOfOrigin": "TH"
               }
             ]
           }
         },
         {
-          "invoiceNumber": "9300079740",
           "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceHead": {
-            "invoiceType": "P",
-            "invoiceCurrency": "USD",
-            "invoiceValue": 23159.52,
-            "grossWeight": 507,
-            "netWeight": 326,
             "deliveryTerms": {
               "code": "FCA",
               "desc": "DUESSELDORF"
             },
-            "supplier": {
+            "invoiceCurrency": "USD",
+            "invoiceType": "P",
+            "invoiceValue": 23159.52,
+            "seller": {
               "addrNo": "11229101"
             },
-            "seller": {
+            "supplier": {
               "addrNo": "11229101"
             }
           },
           "invoiceLines": {
             "line": [
               {
-                "lineNumber": 1,
-                "lineValue": 23159.52,
-                "quantity": 144,
-                "quantityUom": "ST",
-                "price": 160.83,
-                "grossWeight": 507,
-                "netWeight": 326,
                 "deliveryNote": "0099397978",
-                "countryOfOrigin": "Thailand",
+                "documents": {
+                  "document": [
+                    {
+                      "docAvailableFlag": "true",
+                      "docCategory": "4",
+                      "docDate": "2026-11-02T00:00:00.000Z",
+                      "docNo": "70289666",
+                      "docType": "7HHF"
+                    }
+                  ]
+                },
                 "item": {
-                  "partNumber": "754451",
-                  "partDescription": "3ACOOS TRUCK CD BLACK A0454460222; LCD-Modul, Bildschirm fuer Kombiinstrument",
+                  "partDescription": "3ACOOS TRUCK CD BLACK LCD-Modul, Bildschirm fuer Kombiinstrument",
+                  "partNumber": "A0454460222",
                   "tariffCode": {
                     "hsCode": "85249100"
                   }
-                }
+                },
+                "lineNumber": 1,
+                "lineValue": 23159.52,
+                "quantity": 144,
+                "quantityUom": "ST"
               }
             ]
-          }
+          },
+          "invoiceNumber": "9300079740"
         },
         {
-          "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceNumber": "9300079736",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "P",
             "invoiceCurrency": "USD",
             "invoiceValue": 15197.76,
-            "grossWeight": 507,
-            "netWeight": 326,
             "deliveryTerms": {
               "code": "FCA",
               "desc": "DUESSELDORF"
@@ -148,20 +149,18 @@
               {
                 "lineNumber": 1,
                 "deliveryNote": "0099397981",
+                "item": {
+                  "partNumber": "A0454460403",
+                  "partDescription": "LCD Module, Instrument Cluster Screen",
+                  "tariffCode": {
+                    "hsCode": "85249100"
+                  }
+                },
                 "quantity": 72,
                 "quantityUom": "ST",
                 "price": 211.08,
                 "lineValue": 15197.76,
-                "grossWeight": 507,
-                "netWeight": 326,
-                "countryOfOrigin": "Thailand",
-                "item": {
-                  "partNumber": "754456",
-                  "partDescription": "LCD-Module fuer Navigationsgeraete und Radio",
-                  "tariffCode": {
-                    "hsCode": "85249100"
-                  }
-                }
+                "countryOfOrigin": "TH"
               }
             ]
           }
