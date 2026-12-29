@@ -21,7 +21,7 @@
           }
         },
         "recurrence": {
-          "interval": 1,
+          "interval": 10,
           "frequency": "Second"
         },
         "runtimeConfiguration": {
@@ -356,7 +356,7 @@
                   }
                 ],
                 "reasoning": {
-                  "effort": "low"
+                  "effort": "medium"
                 },
                 "max_output_tokens": 32000,
                 "text": {
@@ -871,9 +871,9 @@
                       }
                     ],
                     "reasoning": {
-                      "effort": "low"
+                      "effort": "medium"
                     },
-                    "max_output_tokens": 4000,
+                    "max_output_tokens": 8000,
                     "text": {
                       "format": {
                         "type": "json_schema",
@@ -2223,7 +2223,7 @@
                                   }
                                 ],
                                 "reasoning": {
-                                  "effort": "low"
+                                  "effort": "medium"
                                 },
                                 "max_output_tokens": 16000,
                                 "text": {
