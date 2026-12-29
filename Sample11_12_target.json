@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T10:12:29.3361220Z",
+      "dateTime": "2026-12-29T10:39:07.3816478Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -24,7 +24,7 @@
           "customsDate": "",
           "grossWeight": 23658.75,
           "dispatchCountry": "TR",
-          "destinationPlace": "",
+          "destinationPlace": "WÖRTH AM RHEIN",
           "destinationRegion": "07",
           "motInland": {
             "motMode": "3",
@@ -99,7 +99,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 105.52,
                 "grossWeight": null,
                 "price": 6.26,
                 "lineValue": 539.58,
@@ -148,7 +148,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 80.46,
                 "grossWeight": null,
                 "price": 6.62,
                 "lineValue": 385.17,
@@ -197,7 +197,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 254.14,
                 "grossWeight": null,
                 "price": 3.53,
                 "lineValue": 498.25,
@@ -246,7 +246,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 890.4,
                 "grossWeight": null,
                 "price": 7.1,
                 "lineValue": 2141.99,
@@ -295,7 +295,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 890.4,
                 "grossWeight": null,
                 "price": 7.1,
                 "lineValue": 2141.99,
@@ -344,7 +344,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 23.706,
                 "grossWeight": null,
                 "price": 7.95,
                 "lineValue": 154.18,
@@ -393,7 +393,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 82.62,
                 "grossWeight": null,
                 "price": 6.45,
                 "lineValue": 375.28,
@@ -442,7 +442,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 119,
                 "grossWeight": null,
                 "price": 7.52,
                 "lineValue": 810.25,
@@ -491,7 +491,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 119,
                 "grossWeight": null,
                 "price": 7.53,
                 "lineValue": 811.33,
@@ -540,7 +540,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 1212.08,
                 "grossWeight": null,
                 "price": 39.09,
                 "lineValue": 1684.71,
@@ -589,7 +589,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 1010.784,
                 "grossWeight": null,
                 "price": 33.37,
                 "lineValue": 1150.55,
@@ -638,7 +638,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 650.112,
                 "grossWeight": null,
                 "price": 34.53,
                 "lineValue": 892.91,
@@ -687,7 +687,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 296.856,
                 "grossWeight": null,
                 "price": 49.33,
                 "lineValue": 1275.62,
@@ -736,7 +736,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 1217.28,
                 "grossWeight": null,
                 "price": 14.62,
                 "lineValue": 5040.78,
@@ -785,7 +785,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 740,
                 "grossWeight": null,
                 "price": 19.9,
                 "lineValue": 4288.28,
@@ -834,7 +834,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 3255.12,
                 "grossWeight": null,
                 "price": 16.77,
                 "lineValue": 13009.66,
@@ -883,7 +883,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 706.1,
                 "grossWeight": null,
                 "price": 28.26,
                 "lineValue": 3044.9,
@@ -932,7 +932,7 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 456,
                 "grossWeight": null,
                 "price": 72.68,
                 "lineValue": 1879.43,
@@ -1013,7 +1013,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 591.8,
-                "grossWeight": 1251.8,
+                "grossWeight": null,
                 "price": 8.8,
                 "lineValue": 2085.6,
                 "countryOfOrigin": "TR",
@@ -1035,7 +1035,7 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "61399868",
+                      "docNo": "0018151261",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
@@ -1093,7 +1093,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 282.84,
-                "grossWeight": 282.84,
+                "grossWeight": null,
                 "price": 17.76,
                 "lineValue": 1148.41,
                 "countryOfOrigin": "TR",
@@ -1107,19 +1107,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1142,7 +1142,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 503.2,
-                "grossWeight": 503.2,
+                "grossWeight": null,
                 "price": 4.37,
                 "lineValue": 1883.86,
                 "countryOfOrigin": "TR",
@@ -1156,19 +1156,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1191,7 +1191,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 445.095,
-                "grossWeight": 445.095,
+                "grossWeight": null,
                 "price": 4.72,
                 "lineValue": 1602.36,
                 "countryOfOrigin": "TR",
@@ -1205,19 +1205,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1232,7 +1232,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "870829990000"
+                    "hsCode": "870829909000"
                   }
                 },
                 "quantity": 40,
@@ -1240,7 +1240,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 57.64,
-                "grossWeight": 57.64,
+                "grossWeight": null,
                 "price": 6.69,
                 "lineValue": 288.4,
                 "countryOfOrigin": "TR",
@@ -1254,19 +1254,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1276,12 +1276,12 @@
                 "lineNumber": 5,
                 "item": {
                   "partNumber": "A9607513818",
-                  "partDescription": "ZIEGITTER M-TEIL",
+                  "partDescription": "ZIERGITTER M-TEIL",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "870829990000"
+                    "hsCode": "870829909000"
                   }
                 },
                 "quantity": 752,
@@ -1289,7 +1289,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 364.72,
-                "grossWeight": 364.72,
+                "grossWeight": null,
                 "price": 3.74,
                 "lineValue": 3031.07,
                 "countryOfOrigin": "TR",
@@ -1303,19 +1303,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1338,7 +1338,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 475.8,
-                "grossWeight": 475.8,
+                "grossWeight": null,
                 "price": 22.32,
                 "lineValue": 3127.11,
                 "countryOfOrigin": "TR",
@@ -1352,19 +1352,19 @@
                 "documents": {
                   "document": [
                     {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1418,7 +1418,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": 350.4,
-                "grossWeight": null,
+                "grossWeight": 603.4,
                 "price": 52.64,
                 "lineValue": 2722.56,
                 "countryOfOrigin": "TR",
@@ -1432,19 +1432,19 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "61399868",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    },
-                    {
                       "docNo": "O 0994402",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "N018",
                       "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0018151261",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1469,7 +1469,7 @@
               "calculationOfFreightCosts": "",
               "code2": ""
             },
-            "buyer": "",
+            "buyer": "90700187",
             "exchangeRate": null,
             "packageCount": 2,
             "supplier": {
@@ -1520,7 +1520,7 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "61399868",
+                      "docNo": "0018151261",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
@@ -1569,7 +1569,7 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "61399868",
+                      "docNo": "0018151261",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
@@ -1598,7 +1598,7 @@
               "calculationOfFreightCosts": "",
               "code2": ""
             },
-            "buyer": "",
+            "buyer": "90700000",
             "exchangeRate": null,
             "packageCount": 4,
             "supplier": {
@@ -1641,19 +1641,19 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "O 0994402",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "N018",
-                      "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
                       "docNo": "61399868",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
                       "docAvailableFlag": "true"
                     }
                   ]
@@ -1690,19 +1690,19 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "O 0994402",
-                      "docDate": "2026-10-27T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "N018",
-                      "docCategory": "6",
-                      "docAvailableFlag": "true"
-                    },
-                    {
                       "docNo": "61399868",
                       "docDate": "2026-10-27T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
                       "docAvailableFlag": "true"
                     }
                   ]
