@@ -1,0 +1,988 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26HU911000HULVEEJ3",
+      "partyId": "P_26HU911000HULVEEJ3",
+      "sequenceNum": 1,
+      "transactionId": "26HU911000HULVEEJ3_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T11:14:25.6437135Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "",
+        "shipmentId": "26HU911000HULVEEJ3",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "",
+          "grossWeight": 8980,
+          "dispatchCountry": "HU",
+          "destinationPlace": "",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "AICL632"
+          },
+          "containerIndicator": "0",
+          "container": {
+            "containerNumber": ""
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "HU",
+            "motVehicle": "AICL632"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "340263735",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 17097,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9040320776",
+                  "partDescription": "ENGINE KIT ASSEMBLY-KITTING",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87089390"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 208,
+                "grossWeight": 216,
+                "price": 284.95,
+                "lineValue": 17097,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "86198071",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263736",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 615.95,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9564466010",
+                  "partDescription": "6th GEN-29562548",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "85437090"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 615.95,
+                "lineValue": 615.95,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "86199526",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263737",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 1847.85,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHARD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9564466210",
+                  "partDescription": "6th GEN-29562548",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": ""
+                  }
+                },
+                "quantity": 3,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 615.95,
+                "lineValue": 1847.85,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263737",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263738",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 10367.64,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9594460510",
+                  "partDescription": "6th GEN-29562548",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": ""
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 287.99,
+                "lineValue": 10367.64,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263738",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263740",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 95371.24,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "32201087E030012",
+                  "partDescription": "4500SP PR TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87084050"
+                  }
+                },
+                "quantity": 4,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 23842.81,
+                "lineValue": 95371.24,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263740",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263741",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 724,
+            "netWeight": null,
+            "invoiceValue": 23842.81,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "E030012",
+                  "partDescription": "4500SP PR TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87084050"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": 724,
+                "price": 23842.81,
+                "lineValue": 23842.81,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263746",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33161",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263742",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 140201.64,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "32201609",
+                  "partDescription": "3500SP TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": ""
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 11683.47,
+                "lineValue": 140201.64,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263742",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263743",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 34580.88,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "E031677",
+                  "partDescription": "3200 TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87084050"
+                  }
+                },
+                "quantity": 3,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 11526.96,
+                "lineValue": 34580.88,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263743",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263744",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 7753.57,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0022704901",
+                  "partDescription": "3000 TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": ""
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 7753.57,
+                "lineValue": 7753.57,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263745",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 13226.76,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "29574593",
+                  "partDescription": "SELECTOR ASSEMBLY-PUSH BUTTON",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "85371098"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 20,
+                "grossWeight": 22.5,
+                "price": 244.94,
+                "lineValue": 13226.76,
+                "countryOfOrigin": "US",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263746",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 724,
+            "netWeight": null,
+            "invoiceValue": 23053.92,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0022704901",
+                  "partDescription": "3000 TRANSMISSION",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87084050"
+                  }
+                },
+                "quantity": 2,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": 724,
+                "price": 11526.96,
+                "lineValue": 23053.92,
+                "countryOfOrigin": "HU",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263746",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33161",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263747",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 4408.92,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0452600009",
+                  "partDescription": "SELECTOR ASSEMBLY-PUSH BUTTON",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "85371098"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 20,
+                "grossWeight": 22.5,
+                "price": 244.94,
+                "lineValue": 4408.92,
+                "countryOfOrigin": "US",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263747",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263748",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 22.5,
+            "netWeight": 20,
+            "invoiceValue": 13226.76,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "5110101155"
+            },
+            "seller": {
+              "addrNo": "5110101155"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0452600009",
+                  "partDescription": "SELECTOR ASSEMBLY-PUSH BUTTON",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "85371098"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 20,
+                "grossWeight": 22.5,
+                "price": 244.94,
+                "lineValue": 13226.76,
+                "countryOfOrigin": "US",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "0340263748",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
