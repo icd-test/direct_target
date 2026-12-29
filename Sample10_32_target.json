@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T11:36:44.8428003Z",
+      "dateTime": "2026-12-29T12:30:36.0518071Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -21,10 +21,10 @@
         "shipmentId": "26RS025160C4Q937J6",
         "shipmentHead": {
           "shipmentType": "E",
-          "customsDate": "2026-11-28T00:00:00.000Z",
+          "customsDate": "",
           "grossWeight": 2830.96,
           "dispatchCountry": "RS",
-          "destinationPlace": "",
+          "destinationPlace": "Wörth am Rhein",
           "destinationRegion": "07",
           "motInland": {
             "motMode": "3",
@@ -44,7 +44,7 @@
             "insAmount": null,
             "insProRating": ""
           },
-          "period": "202611",
+          "period": "",
           "countryDestination": "DE",
           "motBorder": {
             "motMode": "3",
@@ -67,7 +67,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH",
+              "desc": "WÖRTH AM RHEIN",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -87,7 +87,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9645004672",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "Daimler Truck-CWE-A9615007308",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -114,8 +114,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -164,7 +164,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "391729"
+                    "hsCode": "3917290000"
                   }
                 },
                 "quantity": 80,
@@ -186,8 +186,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -236,7 +236,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "391729"
+                    "hsCode": "3917290000"
                   }
                 },
                 "quantity": 60,
@@ -258,8 +258,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -283,7 +283,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH",
+              "desc": "WÖRTH AM RHEIN",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -330,8 +330,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -375,7 +375,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9635000447",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "Daimler Truck-CWE-A9635009108",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -402,8 +402,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -474,8 +474,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -531,8 +531,8 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
-                "grossWeight": null,
+                "netWeight": 0.87,
+                "grossWeight": 0.87,
                 "price": 4.91,
                 "lineValue": 39.28,
                 "countryOfOrigin": "RS",
@@ -546,8 +546,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -571,7 +571,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -591,7 +591,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9615006547",
-                  "partDescription": "DAIMLER TRUCK CWE A9615006547",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -618,8 +618,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -643,7 +643,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -663,7 +663,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9655004591",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "DAIMLER TRUCK CWE A9655004591",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -677,7 +677,7 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 1258.4,
+                "price": 12.584,
                 "lineValue": 113.26,
                 "countryOfOrigin": "RS",
                 "prefCountryOfOrigin": "RS",
@@ -690,8 +690,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -762,8 +762,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -807,12 +807,12 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9655002491",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "DAIMLER TRUCK CWE A9655002491",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "391729"
+                    "hsCode": ""
                   }
                 },
                 "quantity": 13,
@@ -834,8 +834,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -879,7 +879,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9645004572",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "Daimler Truck-CWE-A9615007408",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -906,8 +906,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -931,13 +931,13 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 1,
+            "packageCount": null,
             "supplier": {
               "addrNo": "15204183"
             },
@@ -951,7 +951,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9645009572",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "partDescription": "Daimler Truck CWE A9645009572",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -978,8 +978,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1003,7 +1003,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -1050,8 +1050,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1107,8 +1107,8 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": 2.5,
-                "grossWeight": 2.5,
+                "netWeight": null,
+                "grossWeight": null,
                 "price": 3.02,
                 "lineValue": 144.96,
                 "countryOfOrigin": "RS",
@@ -1122,8 +1122,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1181,7 +1181,7 @@
                 "reportingQuantityUom": "",
                 "netWeight": 6.66,
                 "grossWeight": 6.66,
-                "price": 374,
+                "price": 3.74,
                 "lineValue": 336.6,
                 "countryOfOrigin": "RS",
                 "prefCountryOfOrigin": "RS",
@@ -1194,8 +1194,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1219,7 +1219,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -1266,8 +1266,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1338,8 +1338,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1369,7 +1369,7 @@
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 2,
+            "packageCount": null,
             "supplier": {
               "addrNo": "15204183"
             },
@@ -1388,7 +1388,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "391729"
+                    "hsCode": ""
                   }
                 },
                 "quantity": 100,
@@ -1410,8 +1410,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1482,8 +1482,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1507,7 +1507,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -1554,8 +1554,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1579,13 +1579,13 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH",
+              "desc": "WÖRTH AM RHEIN",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 1,
+            "packageCount": null,
             "supplier": {
               "addrNo": "15204183"
             },
@@ -1626,8 +1626,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1698,8 +1698,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1742,13 +1742,13 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "A961500547",
+                  "partNumber": "A9615000547",
                   "partDescription": "Daimler Truck-CWE-A9615008808",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "3917290000"
+                    "hsCode": "391729"
                   }
                 },
                 "quantity": 40,
@@ -1770,8 +1770,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1815,7 +1815,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A9615009008",
-                  "partDescription": "FLUIDNI SISTEMI CEVI ZA MOTORNA VOZILA",
+                  "partDescription": "Daimler Truck-CWE-A9615009008",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -1842,8 +1842,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1892,7 +1892,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "391729"
+                    "hsCode": ""
                   }
                 },
                 "quantity": 50,
@@ -1914,8 +1914,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -1971,9 +1971,9 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
-                "grossWeight": null,
-                "price": 3.43,
+                "netWeight": 27.6,
+                "grossWeight": 27.6,
+                "price": 34.3,
                 "lineValue": 1372,
                 "countryOfOrigin": "RS",
                 "prefCountryOfOrigin": "RS",
@@ -1986,8 +1986,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2045,7 +2045,7 @@
                 "reportingQuantityUom": "",
                 "netWeight": 14.8,
                 "grossWeight": 14.8,
-                "price": 386,
+                "price": 3.86,
                 "lineValue": 772,
                 "countryOfOrigin": "RS",
                 "prefCountryOfOrigin": "RS",
@@ -2058,8 +2058,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2083,7 +2083,7 @@
             "invoiceCurrency": "EUR",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "WÖRTH AM RHEIN",
+              "desc": "WÖRTH",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -2091,10 +2091,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": ""
+              "addrNo": "15204183"
             },
             "seller": {
-              "addrNo": ""
+              "addrNo": "15204183"
             }
           },
           "invoiceLines": {
@@ -2108,7 +2108,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392310"
+                    "hsCode": "39231090"
                   }
                 },
                 "quantity": 2,
@@ -2130,8 +2130,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2149,7 +2149,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392310"
+                    "hsCode": "39231090"
                   }
                 },
                 "quantity": 17,
@@ -2171,8 +2171,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2190,7 +2190,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392350"
+                    "hsCode": "39235090"
                   }
                 },
                 "quantity": 1,
@@ -2212,8 +2212,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2231,7 +2231,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "732690"
+                    "hsCode": "73269040"
                   }
                 },
                 "quantity": 2,
@@ -2253,8 +2253,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2272,7 +2272,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "732690"
+                    "hsCode": "73269040"
                   }
                 },
                 "quantity": 16,
@@ -2294,8 +2294,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2313,7 +2313,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "732690"
+                    "hsCode": "73269040"
                   }
                 },
                 "quantity": 9,
@@ -2335,8 +2335,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2354,7 +2354,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392310"
+                    "hsCode": "39231090"
                   }
                 },
                 "quantity": 6,
@@ -2376,8 +2376,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2395,7 +2395,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392310"
+                    "hsCode": "39231090"
                   }
                 },
                 "quantity": 10,
@@ -2417,8 +2417,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -2436,7 +2436,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": "392310"
+                    "hsCode": "39231090"
                   }
                 },
                 "quantity": 9,
@@ -2458,8 +2458,8 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "ME2688350",
-                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docNo": "MUE2688350",
+                      "docDate": "2026-11-14T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
