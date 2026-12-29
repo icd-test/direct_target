@@ -1,0 +1,1944 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26TR061000021551K7",
+      "partyId": "P_26TR061000021551K7",
+      "sequenceNum": 1,
+      "transactionId": "26TR061000021551K7_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T06:07:23.1219516Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "60",
+        "shipmentId": "26TR061000021551K7",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "",
+          "grossWeight": 23658.75,
+          "dispatchCountry": "TR",
+          "destinationPlace": "",
+          "destinationRegion": "",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "34MJF387"
+          },
+          "containerIndicator": "0",
+          "container": {
+            "containerNumber": ""
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "TR",
+            "motVehicle": "34MJF387"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "CEA2026000002040",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 40124.86,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 45,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615200345",
+                  "partDescription": "HALTER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.319,
+                "grossWeight": null,
+                "price": 6.26,
+                "lineValue": 539.58,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9615200845",
+                  "partDescription": "HALTER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.49,
+                "grossWeight": null,
+                "price": 6.62,
+                "lineValue": 385.17,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9604753603",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 131,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.94,
+                "grossWeight": null,
+                "price": 3.53,
+                "lineValue": 498.25,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A96032226287284",
+                  "partDescription": "UNTERLAGE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 280,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.18,
+                "grossWeight": null,
+                "price": 7.1,
+                "lineValue": 2141.99,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A96032227287284",
+                  "partDescription": "UNTERLAGE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 280,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.18,
+                "grossWeight": null,
+                "price": 7.1,
+                "lineValue": 2141.99,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A9615200545",
+                  "partDescription": "HALTER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.317,
+                "grossWeight": null,
+                "price": 7.95,
+                "lineValue": 154.18,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A9615200745",
+                  "partDescription": "HALTER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.53,
+                "grossWeight": null,
+                "price": 6.45,
+                "lineValue": 375.28,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "A9444230620",
+                  "partDescription": "ABDECKBLECH F BREMSSCHEIBE LI",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830910019"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.19,
+                "grossWeight": null,
+                "price": 7.52,
+                "lineValue": 810.25,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "A9444230720",
+                  "partDescription": "ABDECKBLECH F BREMSSCHEIBE RE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830910011"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.19,
+                "grossWeight": null,
+                "price": 7.53,
+                "lineValue": 811.33,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 10,
+                "item": {
+                  "partNumber": "A96031234357284",
+                  "partDescription": "SCHLUSSQUERTRAEGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979100"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 30.302,
+                "grossWeight": null,
+                "price": 39.09,
+                "lineValue": 1684.71,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 11,
+                "item": {
+                  "partNumber": "A96031240357284",
+                  "partDescription": "SCHLUSSQUERTRAEGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979100"
+                  }
+                },
+                "quantity": 32,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 31.587,
+                "grossWeight": null,
+                "price": 33.37,
+                "lineValue": 1150.55,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 12,
+                "item": {
+                  "partNumber": "A96031235357284",
+                  "partDescription": "SCHLUSSQUERTRAEGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979100"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 27.088,
+                "grossWeight": null,
+                "price": 34.53,
+                "lineValue": 892.91,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 13,
+                "item": {
+                  "partNumber": "A9614921516",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 12.369,
+                "grossWeight": null,
+                "price": 49.33,
+                "lineValue": 1275.62,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 14,
+                "item": {
+                  "partNumber": "A96149205167284",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 320,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.804,
+                "grossWeight": null,
+                "price": 14.62,
+                "lineValue": 5040.78,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 15,
+                "item": {
+                  "partNumber": "A96052162337284",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.7,
+                "grossWeight": null,
+                "price": 19.99,
+                "lineValue": 4288.28,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 16,
+                "item": {
+                  "partNumber": "A96149204167284",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 720,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 4.521,
+                "grossWeight": null,
+                "price": 16.77,
+                "lineValue": 13009.66,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 17,
+                "item": {
+                  "partNumber": "A3753250301",
+                  "partDescription": "FEDERBOCK",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 7.061,
+                "grossWeight": null,
+                "price": 28.26,
+                "lineValue": 3044.9,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 18,
+                "item": {
+                  "partNumber": "A3753251409",
+                  "partDescription": "MITTELLAGERBOCK",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 19,
+                "grossWeight": null,
+                "price": 72.68,
+                "lineValue": 1879.43,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687026",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002041",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 2085.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 11,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9606807955",
+                  "partDescription": "ZB TRAEGER MI UT / THOLL 2500",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870829909000"
+                  }
+                },
+                "quantity": 220,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 2.69,
+                "grossWeight": null,
+                "price": 8.8,
+                "lineValue": 2085.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687029",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002042",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 11081.2,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 44,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603235611",
+                  "partDescription": "STABILISATORLASCHE ALLRAD",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870880990019"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 4.714,
+                "grossWeight": null,
+                "price": 17.76,
+                "lineValue": 1148.41,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9603233463",
+                  "partDescription": "LAGERBOCK",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870880990019"
+                  }
+                },
+                "quantity": 400,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.258,
+                "grossWeight": null,
+                "price": 4.37,
+                "lineValue": 1883.86,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9603233563",
+                  "partDescription": "LAGERBOCK",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870880990019"
+                  }
+                },
+                "quantity": 315,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.413,
+                "grossWeight": null,
+                "price": 4.72,
+                "lineValue": 1602.36,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A9606809314",
+                  "partDescription": "ZB HALTER / E-BRAKE LL VST 2300",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870829909000"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.441,
+                "grossWeight": null,
+                "price": 6.69,
+                "lineValue": 288.4,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A9607513818",
+                  "partDescription": "ZIEGITTER M-TEIL",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870829909000"
+                  }
+                },
+                "quantity": 752,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 0.485,
+                "grossWeight": null,
+                "price": 3.74,
+                "lineValue": 3031.07,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A96149207167284",
+                  "partDescription": "KONSOLE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979921"
+                  }
+                },
+                "quantity": 130,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.66,
+                "grossWeight": null,
+                "price": 22.32,
+                "lineValue": 3127.11,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687027",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002043",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 603.4,
+            "netWeight": 350.4,
+            "invoiceValue": 2722.56,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603400655",
+                  "partDescription": "ZB VERBINDUNGSLEISTE RE RDST4000",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870899979929"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 7.3,
+                "grossWeight": null,
+                "price": 52.64,
+                "lineValue": 2722.56,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687030",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002044",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 357.136,
+            "netWeight": 121.136,
+            "invoiceValue": 2866.08,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9416600940",
+                  "partDescription": "SITZKASTEN",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "940199200000"
+                  }
+                },
+                "quantity": 32,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.473,
+                "grossWeight": null,
+                "price": 63.33,
+                "lineValue": 2183.68,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687031",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9416601040",
+                  "partDescription": "ZB SITZKAST.VST RE",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "940199200000"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1,
+                "grossWeight": null,
+                "price": 68.24,
+                "lineValue": 682.4,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687031",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002045",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1677.534,
+            "netWeight": 1205.534,
+            "invoiceValue": 3658.69,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 4,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9606803331",
+                  "partDescription": "ZB KONSOLE MI UT / FACELIFT",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870829909000"
+                  }
+                },
+                "quantity": 249,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.878,
+                "grossWeight": null,
+                "price": 7.47,
+                "lineValue": 2004.5,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687028",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A96046122407284",
+                  "partDescription": "LENKUNGSBOCK LL / FERRO DOEKUEM",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870894990011"
+                  }
+                },
+                "quantity": 56,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 13.177,
+                "grossWeight": null,
+                "price": 27.41,
+                "lineValue": 1654.19,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "AKS2026102687028",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEP2026000005911",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 10451.75,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "AKSARAY",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 107,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "T5207288",
+                  "partDescription": "GESTELLAUSPUFFANLAGE ET ALLE BR",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690400000"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 253,
+                "grossWeight": 253,
+                "price": 573.75,
+                "lineValue": 573.75,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "MBT2026000022897",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "T5202071",
+                  "partDescription": "CELIK PALET/STAHL LADUNGSTRAGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690400000"
+                  }
+                },
+                "quantity": 96,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 5760,
+                "grossWeight": 5760,
+                "price": 88,
+                "lineValue": 8448,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "MBT2026000022897",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "T5202032",
+                  "partDescription": "CELIK PALET/STAHL LADUNGSTRAGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690400000"
+                  }
+                },
+                "quantity": 7,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 826,
+                "grossWeight": 826,
+                "price": 140,
+                "lineValue": 980,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "MBT2026000022897",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "T5202072",
+                  "partDescription": "CELIK PALET/STAHL LADUNGSTRAGER",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690400000"
+                  }
+                },
+                "quantity": 3,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 312,
+                "grossWeight": 312,
+                "price": 150,
+                "lineValue": 450,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "MBT2026000022897",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "61399868 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

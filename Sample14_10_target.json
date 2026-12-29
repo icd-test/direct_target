@@ -1,0 +1,680 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE720296686792J9",
+      "partyId": "P_26DE720296686792J9",
+      "sequenceNum": 1,
+      "transactionId": "26DE720296686792J9_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T06:09:02.8856437Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "69",
+        "shipmentId": "26DE720296686792J9",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "",
+          "grossWeight": 18484,
+          "dispatchCountry": "TR",
+          "destinationPlace": "",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "34 ED 7059"
+          },
+          "containerIndicator": "0",
+          "container": {
+            "containerNumber": ""
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "TR",
+            "motVehicle": "34 ED 7059"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "309152",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 18484,
+            "netWeight": 14225.32,
+            "invoiceValue": 70645.04,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "GEBZE",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 42,
+            "supplier": {
+              "addrNo": "18572602"
+            },
+            "seller": {
+              "addrNo": "18572602"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0094206624",
+                  "partDescription": "T30 Secure SBC Disc",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 600,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 20.05,
+                "lineValue": 12030,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415439",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A0094206624",
+                  "partDescription": "T30 Secure SBC Disc",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 600,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 20.05,
+                "lineValue": 12030,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415439",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A0094202624",
+                  "partDescription": "T30 Service Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 17.11,
+                "lineValue": 1711,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415440",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A0094202724",
+                  "partDescription": "T30 Service Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 17.11,
+                "lineValue": 1711,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415441",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A0234206318",
+                  "partDescription": "14/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 52,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 52.51,
+                "lineValue": 2730.52,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415442",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A0234206318",
+                  "partDescription": "14/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 52,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 52.51,
+                "lineValue": 2730.52,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415442",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A0234206418",
+                  "partDescription": "14/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 52,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 52.51,
+                "lineValue": 2730.52,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415443",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "A0244203318",
+                  "partDescription": "24/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 59.23,
+                "lineValue": 592.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415451",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "A0244203218",
+                  "partDescription": "24/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 59.23,
+                "lineValue": 592.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415452",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 10,
+                "item": {
+                  "partNumber": "A0244203518",
+                  "partDescription": "24/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 59.23,
+                "lineValue": 592.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415453",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 11,
+                "item": {
+                  "partNumber": "A0244203418",
+                  "partDescription": "T24/24 D/P Disc Brake Chamber",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 59.23,
+                "lineValue": 592.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415454",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 12,
+                "item": {
+                  "partNumber": "A0244205118",
+                  "partDescription": "T30/30 D/P Scam Spring Brake",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87083099"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 62.53,
+                "lineValue": 625.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "415455",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349370439",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O 0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

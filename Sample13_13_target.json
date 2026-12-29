@@ -1,0 +1,174 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE345496715415J6",
+      "partyId": "P_26DE345496715415J6",
+      "sequenceNum": 1,
+      "transactionId": "26DE345496715415J6_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T06:10:44.8124241Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "69",
+        "shipmentId": "26DE345496715415J6",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-13T00:00:00.000Z",
+          "grossWeight": 13168,
+          "dispatchCountry": "KR",
+          "destinationPlace": "",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "WOH-MB777"
+          },
+          "containerIndicator": "1",
+          "container": {
+            "containerNumber": "MRSU0180676"
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "",
+            "motVehicle": "WOH-MB777"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "DAM260506-K01; DAM260506-K02; DAM260519-K02",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-08-13T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 13168,
+            "netWeight": 12416,
+            "invoiceValue": 51362782,
+            "invoiceCurrency": "KRW",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 21,
+            "supplier": {
+              "addrNo": "18579094"
+            },
+            "seller": {
+              "addrNo": "18579094"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A7753510211",
+                  "partDescription": "NFD Bearing Cap",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87085099"
+                  }
+                },
+                "quantity": 2640,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 7656,
+                "grossWeight": 8184,
+                "price": 10789.44,
+                "lineValue": 28484122,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "20260544",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "PLIHQ4H60062",
+                      "docDate": "2026-05-17T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A7753510311",
+                  "partDescription": "NFD Bearing Cap",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87085099"
+                  }
+                },
+                "quantity": 2800,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 4760,
+                "grossWeight": 4984,
+                "price": 8170.95,
+                "lineValue": 22878660,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "20260545",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "PLIHQ4H60063",
+                      "docDate": "2026-05-17T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
