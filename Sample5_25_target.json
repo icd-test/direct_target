@@ -11,13 +11,13 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T11:23:37.2136388Z",
+      "dateTime": "2026-12-29T12:44:17.6254714Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
       "shipment": {
         "company": "",
-        "plant": "60",
+        "plant": "",
         "shipmentId": "26DE665398857859J1",
         "shipmentHead": {
           "shipmentType": "E",
@@ -32,7 +32,7 @@
           },
           "containerIndicator": "1",
           "container": {
-            "containerNumber": ""
+            "containerNumber": "MSNU9787772"
           },
           "freight": {
             "frtAmount": null,
@@ -92,14 +92,14 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 77,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 3311,
                 "grossWeight": 4781,
                 "price": 992.53,
                 "lineValue": 76424.81,
@@ -114,7 +114,7 @@
                 "documents": {
                   "document": [
                     {
-                      "docNo": "SLSHA013191",
+                      "docNo": "177FDFDFS389200",
                       "docDate": "2026-07-24T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
@@ -164,14 +164,14 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 90,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 3870,
                 "grossWeight": 5220,
                 "price": 1072.49,
                 "lineValue": 96524.1,
@@ -184,16 +184,7 @@
                 "stockType": "",
                 "deliveryNote": "10469241",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "SLSHA013473",
-                      "docDate": "2026-08-22T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
@@ -236,14 +227,14 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 44,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": 704,
+                "netWeight": 430,
                 "grossWeight": 854,
                 "price": 285.02,
                 "lineValue": 12540.88,
@@ -256,16 +247,7 @@
                 "stockType": "",
                 "deliveryNote": "10469241",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "SLSHA013139",
-                      "docDate": "2026-07-16T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
@@ -308,14 +290,14 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 88,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 2024,
                 "grossWeight": 2324,
                 "price": 366.64,
                 "lineValue": 32264.32,
@@ -328,16 +310,7 @@
                 "stockType": "",
                 "deliveryNote": "10469241",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "SLSHA013139",
-                      "docDate": "2026-07-16T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
@@ -374,13 +347,13 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "A96032618657284",
+                  "partNumber": "A9603261865",
                   "partDescription": "Torsion Bar",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 30,
@@ -392,7 +365,7 @@
                 "price": 439.28,
                 "lineValue": 13178.4,
                 "countryOfOrigin": "CN",
-                "prefCountryOfOrigin": "",
+                "prefCountryOfOrigin": "CN",
                 "customsProcedure": "",
                 "statisticalCode": "",
                 "transactionType": "",
@@ -437,20 +410,20 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "A96032621657284",
+                  "partNumber": "A9603262165",
                   "partDescription": "Torsion Bar",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 30,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 370,
                 "grossWeight": 1260,
                 "price": 552.02,
                 "lineValue": 16560.6,
@@ -463,16 +436,7 @@
                 "stockType": "",
                 "deliveryNote": "10469241",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "SLSHA013473",
-                      "docDate": "2026-08-22T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
@@ -509,13 +473,13 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "A96032622657284",
+                  "partNumber": "A9603262265",
                   "partDescription": "Torsion Bar",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 30,
@@ -578,14 +542,14 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 70,
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": null,
+                "netWeight": 840,
                 "grossWeight": 1250,
                 "price": 354.52,
                 "lineValue": 24816.4,
@@ -650,7 +614,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87088055"
                   }
                 },
                 "quantity": 70,
@@ -670,16 +634,7 @@
                 "stockType": "",
                 "deliveryNote": "10469241",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "SLSHA012280",
-                      "docDate": "2026-03-15T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
