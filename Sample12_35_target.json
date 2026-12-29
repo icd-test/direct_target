@@ -1,0 +1,678 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE665396378901J5",
+      "partyId": "P_26DE665396378901J5",
+      "sequenceNum": 1,
+      "transactionId": "26DE665396378901J5_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T11:19:06.9577085Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "60",
+        "shipmentId": "26DE665396378901J5",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-07-31T00:00:00.000Z",
+          "grossWeight": 10134,
+          "dispatchCountry": "CN",
+          "destinationPlace": "Wörth",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "",
+            "motVehicle": ""
+          },
+          "containerIndicator": "1",
+          "container": {
+            "containerNumber": "MSCU5341670"
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "202607",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "",
+            "motVehicle": ""
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "10441684-DT-02",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 683,
+            "netWeight": 473,
+            "invoiceValue": 11904.86,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A96032080117284",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 11,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 473,
+                "grossWeight": 683,
+                "price": 1082.26,
+                "lineValue": 11904.86,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-03",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1366,
+            "netWeight": 946,
+            "invoiceValue": 21835.66,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603208111",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 992.53,
+                "lineValue": 9925.3,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9603208111",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 992.53,
+                "lineValue": 11910.36,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-04",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1366,
+            "netWeight": 946,
+            "invoiceValue": 21835.66,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A96032082117284",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 22,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 946,
+                "grossWeight": 1366,
+                "price": 992.53,
+                "lineValue": 21835.66,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-06",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2320,
+            "netWeight": 1720,
+            "invoiceValue": 42899.6,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 4,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603209811",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1720,
+                "grossWeight": 2320,
+                "price": 1072.49,
+                "lineValue": 42899.6,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-07",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 774,
+            "netWeight": 624,
+            "invoiceValue": 11079.64,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603230817",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 52,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 624,
+                "grossWeight": 774,
+                "price": 213.07,
+                "lineValue": 11079.64,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-12",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1260,
+            "netWeight": 1110,
+            "invoiceValue": 16560.6,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603262165",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1110,
+                "grossWeight": 1260,
+                "price": 552.02,
+                "lineValue": 16560.6,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-13",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1115,
+            "netWeight": 960,
+            "invoiceValue": 14344.5,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603262265",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 960,
+                "grossWeight": 1115,
+                "price": 478.15,
+                "lineValue": 14344.5,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10441684-DT-20",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-07-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1250,
+            "netWeight": 840,
+            "invoiceValue": 24816.4,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603101839",
+                  "partDescription": "Torsion Bar",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "87088055"
+                  }
+                },
+                "quantity": 70,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 840,
+                "grossWeight": 1250,
+                "price": 354.52,
+                "lineValue": 24816.4,
+                "countryOfOrigin": "CN",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10441684",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "SLSHA012427",
+                      "docDate": "2026-04-08T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
