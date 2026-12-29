@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T11:14:25.6437135Z",
+      "dateTime": "2026-12-29T12:22:03.9698609Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -24,7 +24,7 @@
           "customsDate": "",
           "grossWeight": 8980,
           "dispatchCountry": "HU",
-          "destinationPlace": "",
+          "destinationPlace": "Wörth",
           "destinationRegion": "07",
           "motInland": {
             "motMode": "3",
@@ -56,13 +56,13 @@
       },
       "invoice": [
         {
-          "invoiceNumber": "340263735",
+          "invoiceNumber": "0340263735",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "I",
-            "grossWeight": null,
-            "netWeight": null,
+            "grossWeight": 216,
+            "netWeight": 208,
             "invoiceValue": 17097,
             "invoiceCurrency": "USD",
             "deliveryTerms": {
@@ -72,13 +72,13 @@
               "code2": ""
             },
             "buyer": "",
-            "exchangeRate": null,
-            "packageCount": null,
+            "exchangeRate": 334.86,
+            "packageCount": 1,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -128,7 +128,7 @@
           }
         },
         {
-          "invoiceNumber": "340263736",
+          "invoiceNumber": "0340263736",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -147,10 +147,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -200,7 +200,7 @@
           }
         },
         {
-          "invoiceNumber": "340263737",
+          "invoiceNumber": "0340263737",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -211,7 +211,7 @@
             "invoiceCurrency": "USD",
             "deliveryTerms": {
               "code": "FCA",
-              "desc": "SZENTGOTTHARD",
+              "desc": "SZENTGOTTHÁRD",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -219,10 +219,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -236,7 +236,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "85437090"
                   }
                 },
                 "quantity": 3,
@@ -254,7 +254,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263737",
+                "deliveryNote": "86199527",
                 "documents": {
                   "document": [
                     {
@@ -272,7 +272,7 @@
           }
         },
         {
-          "invoiceNumber": "340263738",
+          "invoiceNumber": "0340263738",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -283,7 +283,7 @@
             "invoiceCurrency": "USD",
             "deliveryTerms": {
               "code": "FCA",
-              "desc": "SZENTGOTTHÁRD",
+              "desc": "SZENTGOTTHARD",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -291,10 +291,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -308,7 +308,7 @@
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "85437090"
                   }
                 },
                 "quantity": 36,
@@ -326,7 +326,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263738",
+                "deliveryNote": "86199529",
                 "documents": {
                   "document": [
                     {
@@ -344,7 +344,79 @@
           }
         },
         {
-          "invoiceNumber": "340263740",
+          "invoiceNumber": "0340263740",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 1727.94,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": ""
+            },
+            "seller": {
+              "addrNo": ""
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A43744461010",
+                  "partDescription": "6th GEN-29562548",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "85437090"
+                  }
+                },
+                "quantity": 6,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 28,
+                "grossWeight": 31.5,
+                "price": 287.99,
+                "lineValue": 1727.94,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "86199530",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "2026/33160",
+                      "docDate": "2026-11-18T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "0340263741",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -363,10 +435,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -374,7 +446,7 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "32201087E030012",
+                  "partNumber": "A9592700201",
                   "partDescription": "4500SP PR TRANSMISSION",
                   "productGroup": "",
                   "productCategory": "",
@@ -398,7 +470,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263740",
+                "deliveryNote": "86198073",
                 "documents": {
                   "document": [
                     {
@@ -416,12 +488,12 @@
           }
         },
         {
-          "invoiceNumber": "340263741",
+          "invoiceNumber": "0340263742",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "I",
-            "grossWeight": 724,
+            "grossWeight": null,
             "netWeight": null,
             "invoiceValue": 23842.81,
             "invoiceCurrency": "USD",
@@ -433,12 +505,12 @@
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 2,
+            "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -446,7 +518,7 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "E030012",
+                  "partNumber": "A9592700201",
                   "partDescription": "4500SP PR TRANSMISSION",
                   "productGroup": "",
                   "productCategory": "",
@@ -460,7 +532,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": null,
-                "grossWeight": 724,
+                "grossWeight": null,
                 "price": 23842.81,
                 "lineValue": 23842.81,
                 "countryOfOrigin": "HU",
@@ -470,11 +542,11 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263746",
+                "deliveryNote": "86199531",
                 "documents": {
                   "document": [
                     {
-                      "docNo": "2026/33161",
+                      "docNo": "2026/33160",
                       "docDate": "2026-11-18T00:00:00.000Z",
                       "docValidFrom": "",
                       "docType": "7HHF",
@@ -488,7 +560,7 @@
           }
         },
         {
-          "invoiceNumber": "340263742",
+          "invoiceNumber": "0340263743",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -507,10 +579,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -518,13 +590,13 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "32201609",
+                  "partNumber": "A4372700101",
                   "partDescription": "3500SP TRANSMISSION",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87084050"
                   }
                 },
                 "quantity": 12,
@@ -542,7 +614,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263742",
+                "deliveryNote": "86199532",
                 "documents": {
                   "document": [
                     {
@@ -560,7 +632,7 @@
           }
         },
         {
-          "invoiceNumber": "340263743",
+          "invoiceNumber": "0340263744",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -579,10 +651,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -590,7 +662,7 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "E031677",
+                  "partNumber": "A9562705401",
                   "partDescription": "3200 TRANSMISSION",
                   "productGroup": "",
                   "productCategory": "",
@@ -614,7 +686,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263743",
+                "deliveryNote": "86199533",
                 "documents": {
                   "document": [
                     {
@@ -632,7 +704,7 @@
           }
         },
         {
-          "invoiceNumber": "340263744",
+          "invoiceNumber": "0340263745",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -651,10 +723,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -662,13 +734,13 @@
               {
                 "lineNumber": 1,
                 "item": {
-                  "partNumber": "A0022704901",
+                  "partNumber": "A9562705101",
                   "partDescription": "3000 TRANSMISSION",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
                   "tariffCode": {
-                    "hsCode": ""
+                    "hsCode": "87084050"
                   }
                 },
                 "quantity": 1,
@@ -686,70 +758,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "",
-                "documents": {
-                  "document": []
-                }
-              }
-            ]
-          }
-        },
-        {
-          "invoiceNumber": "340263745",
-          "invoiceVersion": "",
-          "invoiceDate": "2026-11-18T00:00:00.000Z",
-          "invoiceHead": {
-            "invoiceType": "I",
-            "grossWeight": null,
-            "netWeight": null,
-            "invoiceValue": 13226.76,
-            "invoiceCurrency": "USD",
-            "deliveryTerms": {
-              "code": "FCA",
-              "desc": "SZENTGOTTHÁRD",
-              "calculationOfFreightCosts": "",
-              "code2": ""
-            },
-            "buyer": "",
-            "exchangeRate": null,
-            "packageCount": null,
-            "supplier": {
-              "addrNo": "5110101155"
-            },
-            "seller": {
-              "addrNo": "5110101155"
-            }
-          },
-          "invoiceLines": {
-            "line": [
-              {
-                "lineNumber": 1,
-                "item": {
-                  "partNumber": "29574593",
-                  "partDescription": "SELECTOR ASSEMBLY-PUSH BUTTON",
-                  "productGroup": "",
-                  "productCategory": "",
-                  "usageType": "",
-                  "tariffCode": {
-                    "hsCode": "85371098"
-                  }
-                },
-                "quantity": 54,
-                "quantityUom": "ST",
-                "reportingQuantity": null,
-                "reportingQuantityUom": "",
-                "netWeight": 20,
-                "grossWeight": 22.5,
-                "price": 244.94,
-                "lineValue": 13226.76,
-                "countryOfOrigin": "US",
-                "prefCountryOfOrigin": "",
-                "customsProcedure": "",
-                "statisticalCode": "",
-                "transactionType": "",
-                "prefRequestCode": "",
-                "stockType": "",
-                "deliveryNote": "",
+                "deliveryNote": "86199534",
                 "documents": {
                   "document": [
                     {
@@ -767,12 +776,12 @@
           }
         },
         {
-          "invoiceNumber": "340263746",
+          "invoiceNumber": "0340263746",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "I",
-            "grossWeight": 724,
+            "grossWeight": null,
             "netWeight": null,
             "invoiceValue": 23053.92,
             "invoiceCurrency": "USD",
@@ -784,12 +793,12 @@
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 2,
+            "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -811,7 +820,7 @@
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
                 "netWeight": null,
-                "grossWeight": 724,
+                "grossWeight": null,
                 "price": 11526.96,
                 "lineValue": 23053.92,
                 "countryOfOrigin": "HU",
@@ -821,7 +830,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263746",
+                "deliveryNote": "86199535",
                 "documents": {
                   "document": [
                     {
@@ -839,7 +848,7 @@
           }
         },
         {
-          "invoiceNumber": "340263747",
+          "invoiceNumber": "0340263747",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
@@ -856,12 +865,12 @@
             },
             "buyer": "",
             "exchangeRate": null,
-            "packageCount": 2,
+            "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -882,8 +891,8 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": 20,
-                "grossWeight": 22.5,
+                "netWeight": null,
+                "grossWeight": null,
                 "price": 244.94,
                 "lineValue": 4408.92,
                 "countryOfOrigin": "US",
@@ -893,31 +902,22 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263747",
+                "deliveryNote": "86199528",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "2026/33160",
-                      "docDate": "2026-11-18T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
           }
         },
         {
-          "invoiceNumber": "340263748",
+          "invoiceNumber": "0340263748",
           "invoiceVersion": "",
           "invoiceDate": "2026-11-18T00:00:00.000Z",
           "invoiceHead": {
             "invoiceType": "I",
-            "grossWeight": 22.5,
-            "netWeight": 20,
+            "grossWeight": null,
+            "netWeight": null,
             "invoiceValue": 13226.76,
             "invoiceCurrency": "USD",
             "deliveryTerms": {
@@ -930,10 +930,10 @@
             "exchangeRate": null,
             "packageCount": null,
             "supplier": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             },
             "seller": {
-              "addrNo": "5110101155"
+              "addrNo": ""
             }
           },
           "invoiceLines": {
@@ -954,8 +954,8 @@
                 "quantityUom": "ST",
                 "reportingQuantity": null,
                 "reportingQuantityUom": "",
-                "netWeight": 20,
-                "grossWeight": 22.5,
+                "netWeight": null,
+                "grossWeight": null,
                 "price": 244.94,
                 "lineValue": 13226.76,
                 "countryOfOrigin": "US",
@@ -965,18 +965,9 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "0340263748",
+                "deliveryNote": "86199580",
                 "documents": {
-                  "document": [
-                    {
-                      "docNo": "2026/33160",
-                      "docDate": "2026-11-18T00:00:00.000Z",
-                      "docValidFrom": "",
-                      "docType": "7HHF",
-                      "docCategory": "4",
-                      "docAvailableFlag": "true"
-                    }
-                  ]
+                  "document": []
                 }
               }
             ]
