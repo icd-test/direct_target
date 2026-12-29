@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T10:16:09.0560328Z",
+      "dateTime": "2026-12-29T10:44:21.4079410Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -24,8 +24,8 @@
           "customsDate": "2026-08-13T00:00:00.000Z",
           "grossWeight": 13168,
           "dispatchCountry": "KR",
-          "destinationPlace": "",
-          "destinationRegion": "03",
+          "destinationPlace": "Kassel",
+          "destinationRegion": "06",
           "motInland": {
             "motMode": "3",
             "motVehicle": "WOH-MB777"
@@ -56,7 +56,7 @@
       },
       "invoice": [
         {
-          "invoiceNumber": "DAM260506-K01",
+          "invoiceNumber": "20260544 / DAM260506-K01",
           "invoiceVersion": "",
           "invoiceDate": "2026-08-13T00:00:00.000Z",
           "invoiceHead": {
@@ -128,7 +128,7 @@
           }
         },
         {
-          "invoiceNumber": "20260545",
+          "invoiceNumber": "20260545 / DAM260506-K02 / DAM260519-K02",
           "invoiceVersion": "",
           "invoiceDate": "2026-08-13T00:00:00.000Z",
           "invoiceHead": {
@@ -139,7 +139,7 @@
             "invoiceCurrency": "KRW",
             "deliveryTerms": {
               "code": "DAP",
-              "desc": "KASSEL, GERMANY",
+              "desc": "KASSEL",
               "calculationOfFreightCosts": "",
               "code2": ""
             },
@@ -185,6 +185,14 @@
                 "deliveryNote": "20260545",
                 "documents": {
                   "document": [
+                    {
+                      "docNo": "PLIHQ4H60063",
+                      "docDate": "2026-05-17T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
                     {
                       "docNo": "PLIHQ4H60062",
                       "docDate": "2026-05-17T00:00:00.000Z",
