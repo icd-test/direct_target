@@ -1,0 +1,2477 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26RS025160C4Q937J6",
+      "partyId": "P_26RS025160C4Q937J6",
+      "sequenceNum": 1,
+      "transactionId": "26RS025160C4Q937J6_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T11:36:44.8428003Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "60",
+        "shipmentId": "26RS025160C4Q937J6",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-28T00:00:00.000Z",
+          "grossWeight": 2830.96,
+          "dispatchCountry": "RS",
+          "destinationPlace": "",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "SU238AI"
+          },
+          "containerIndicator": "0",
+          "container": {
+            "containerNumber": ""
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "RS",
+            "motVehicle": "SU238AI"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "00073008",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3.74,
+            "netWeight": 3.74,
+            "invoiceValue": 132.96,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645004672",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "3917290000"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.74,
+                "grossWeight": 3.74,
+                "price": 2.77,
+                "lineValue": 132.96,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086533",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073009",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2.72,
+            "netWeight": 2.72,
+            "invoiceValue": 286.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635008908",
+                  "partDescription": "Daimler Truck-CWE-A9635008908",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 2.72,
+                "grossWeight": 2.72,
+                "price": 3.58,
+                "lineValue": 286.4,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086535",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073010",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3.48,
+            "netWeight": 3.48,
+            "invoiceValue": 187.2,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615007008",
+                  "partDescription": "Daimler Truck-CWE-A9615007008",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.48,
+                "grossWeight": 3.48,
+                "price": 3.12,
+                "lineValue": 187.2,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086536",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073011",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3.49,
+            "netWeight": 3.49,
+            "invoiceValue": 379.8,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635008708",
+                  "partDescription": "ASSY Cooling Water Tube System",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 3.49,
+                "grossWeight": 3.49,
+                "price": 6.33,
+                "lineValue": 379.8,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086537",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073012",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2.88,
+            "netWeight": 2.88,
+            "invoiceValue": 278.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635000447",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 2.88,
+                "grossWeight": 2.88,
+                "price": 3.48,
+                "lineValue": 278.4,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086539",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073013",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1.35,
+            "netWeight": 1.35,
+            "invoiceValue": 185.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635000547",
+                  "partDescription": "ASSY Cooling Water Tube System",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.35,
+                "grossWeight": 1.35,
+                "price": 2.32,
+                "lineValue": 185.6,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086540",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073014",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 0.87,
+            "netWeight": 0.87,
+            "invoiceValue": 39.28,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006647",
+                  "partDescription": "DAIMLER TRUCK CWE A9615006647",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 8,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 4.91,
+                "lineValue": 39.28,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086543",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073015",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1.53,
+            "netWeight": 1.53,
+            "invoiceValue": 62.25,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006547",
+                  "partDescription": "DAIMLER TRUCK CWE A9615006547",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 15,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 1.53,
+                "grossWeight": 1.53,
+                "price": 4.15,
+                "lineValue": 62.25,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086544",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073016",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": null,
+            "netWeight": null,
+            "invoiceValue": 113.26,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9655004591",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 9,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1258.4,
+                "lineValue": 113.26,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086541",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073017",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 0.6,
+            "netWeight": 0.6,
+            "invoiceValue": 113.19,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615001147",
+                  "partDescription": "CWE Daimler Truck A9615001147",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 0.6,
+                "grossWeight": 0.6,
+                "price": 3.773,
+                "lineValue": 113.19,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086538",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "100073018",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 0.83,
+            "netWeight": 0.83,
+            "invoiceValue": 73.88,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9655002491",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 13,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 0.83,
+                "grossWeight": 0.83,
+                "price": 5.6833,
+                "lineValue": 73.88,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086542",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073019",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2.81,
+            "netWeight": 2.81,
+            "invoiceValue": 99.36,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645004572",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "3917290000"
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 2.81,
+                "grossWeight": 2.81,
+                "price": 2.76,
+                "lineValue": 99.36,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086534",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073020",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 13.5,
+            "netWeight": 13.5,
+            "invoiceValue": 753.75,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645009572",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA AUTO INDUSTRIJU",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 75,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 13.5,
+                "grossWeight": 13.5,
+                "price": 10.05,
+                "lineValue": 753.75,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086531",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073021",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 10.32,
+            "netWeight": 10.32,
+            "invoiceValue": 441.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645009672",
+                  "partDescription": "Daimler Truck CWE A9645009672",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 10.32,
+                "grossWeight": 10.32,
+                "price": 7.36,
+                "lineValue": 441.6,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086530",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073022",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2.5,
+            "netWeight": 2.5,
+            "invoiceValue": 144.96,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006908",
+                  "partDescription": "Daimler Truck-CWE-A9615006908",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 2.5,
+                "grossWeight": 2.5,
+                "price": 3.02,
+                "lineValue": 144.96,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086529",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073023",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 6.66,
+            "netWeight": 6.66,
+            "invoiceValue": 336.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645001008",
+                  "partDescription": "Daimler Truck-CWE-A9645001008",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "3917290000"
+                  }
+                },
+                "quantity": 90,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 6.66,
+                "grossWeight": 6.66,
+                "price": 374,
+                "lineValue": 336.6,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086528",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073024",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 108,
+            "netWeight": 108,
+            "invoiceValue": 3055.32,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008708",
+                  "partDescription": "Daimler Truck-CWE-A9615008708",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 108,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 108,
+                "grossWeight": 108,
+                "price": 28.29,
+                "lineValue": 3055.32,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086556",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073025",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 122.98,
+            "netWeight": 122.98,
+            "invoiceValue": 3696.84,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 7,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615005908",
+                  "partDescription": "Daimler Truck-CWE-A9615005908",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 126,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 122.98,
+                "grossWeight": 122.98,
+                "price": 29.34,
+                "lineValue": 3696.84,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086555",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073026",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 104.5,
+            "netWeight": 104.5,
+            "invoiceValue": 2482,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 2,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645001005",
+                  "partDescription": "Daimler Truck-CWE-A9645001005",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 104.5,
+                "grossWeight": 104.5,
+                "price": 24.82,
+                "lineValue": 2482,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086554",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "100073027",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 23.6,
+            "netWeight": 23.6,
+            "invoiceValue": 1289.68,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615000947",
+                  "partDescription": "CWE Daimler truck A9615000947",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 23.6,
+                "grossWeight": 23.6,
+                "price": 32.242,
+                "lineValue": 1289.68,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086545",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "100073028",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 29.69,
+            "netWeight": 29.69,
+            "invoiceValue": 1318.2,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 3,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008008",
+                  "partDescription": "ASSY Cooling Water Tube System",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 29.69,
+                "grossWeight": 29.69,
+                "price": 21.97,
+                "lineValue": 1318.2,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086523",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073029",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 45,
+            "netWeight": 45,
+            "invoiceValue": 1111.05,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645008689",
+                  "partDescription": "ASSY Cooling Water Tube System",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 45,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 45,
+                "grossWeight": 45,
+                "price": 24.69,
+                "lineValue": 1111.05,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086526",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073030",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 40.65,
+            "netWeight": 40.65,
+            "invoiceValue": 1794.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 4,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008208",
+                  "partDescription": "ASSY Cooling Water Tube System",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 40.65,
+                "grossWeight": 40.65,
+                "price": 22.43,
+                "lineValue": 1794.4,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086524",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073031",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 29.52,
+            "netWeight": 29.52,
+            "invoiceValue": 610,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A961500547",
+                  "partDescription": "Daimler Truck-CWE-A9615008808",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "3917290000"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 29.52,
+                "grossWeight": 29.52,
+                "price": 15.25,
+                "lineValue": 610,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086532",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "100073032",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 42.16,
+            "netWeight": 42.16,
+            "invoiceValue": 1190.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615009008",
+                  "partDescription": "FLUIDNI SISTEMI CEVI ZA MOTORNA VOZILA",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 42.16,
+                "grossWeight": 42.16,
+                "price": 29.76,
+                "lineValue": 1190.4,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086522",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073033",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 45,
+            "netWeight": 45,
+            "invoiceValue": 2043.3,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9605001547",
+                  "partDescription": "CWE Daimler Truck A9605001547",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 50,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 45,
+                "grossWeight": 45,
+                "price": 40.866,
+                "lineValue": 2043.3,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086521",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073034",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 27.6,
+            "netWeight": 27.6,
+            "invoiceValue": 1372,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615001047",
+                  "partDescription": "CWE Daimler truck A9615001047",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "391729"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 3.43,
+                "lineValue": 1372,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086525",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "00073035",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14.8,
+            "netWeight": 14.8,
+            "invoiceValue": 772,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645000908",
+                  "partDescription": "Daimler Truck-CWE-A9645000908",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "3917290000"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": 14.8,
+                "grossWeight": 14.8,
+                "price": 386,
+                "lineValue": 772,
+                "countryOfOrigin": "RS",
+                "prefCountryOfOrigin": "RS",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "10086520",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "PF20042027",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 2135.18,
+            "netWeight": 2135.18,
+            "invoiceValue": 72,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "WÖRTH AM RHEIN",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": null,
+            "supplier": {
+              "addrNo": ""
+            },
+            "seller": {
+              "addrNo": ""
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "3215",
+                  "partDescription": "KLT box 3215",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392310"
+                  }
+                },
+                "quantity": 2,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 2,
+                "countryOfOrigin": "",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "6429",
+                  "partDescription": "KLT 6429 daimler 020",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392310"
+                  }
+                },
+                "quantity": 17,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 17,
+                "countryOfOrigin": "",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "209040",
+                  "partDescription": "DAIMLER LID 9040",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392350"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 1,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "205010",
+                  "partDescription": "Steel pallet 205010",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690"
+                  }
+                },
+                "quantity": 2,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 2,
+                "countryOfOrigin": "",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "202071",
+                  "partDescription": "STL-202071",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690"
+                  }
+                },
+                "quantity": 16,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 16,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "202072",
+                  "partDescription": "STL-202072",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "732690"
+                  }
+                },
+                "quantity": 9,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 9,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "6414",
+                  "partDescription": "KLT 6414 daimler",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392310"
+                  }
+                },
+                "quantity": 6,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 6,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "4329",
+                  "partDescription": "KLT 4329 daimler",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392310"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 10,
+                "countryOfOrigin": "DE",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "4314",
+                  "partDescription": "KLT 4314 daimler",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "392310"
+                  }
+                },
+                "quantity": 9,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 1,
+                "lineValue": 9,
+                "countryOfOrigin": "",
+                "prefCountryOfOrigin": "",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "ME2688350",
+                      "docDate": "2026-11-20T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
