@@ -11,7 +11,7 @@
     },
     "metadata": {
       "connectionId": "MICWebService",
-      "dateTime": "2026-12-29T10:14:16.5883842Z",
+      "dateTime": "2026-12-29T10:41:37.2291649Z",
       "partnerId": "COMMON"
     },
     "importShipment": {
@@ -63,7 +63,7 @@
             "invoiceType": "I",
             "grossWeight": 14693.15,
             "netWeight": 12565.77,
-            "invoiceValue": 255783.3,
+            "invoiceValue": 254370.56,
             "invoiceCurrency": "USD",
             "deliveryTerms": {
               "code": "DAP",
@@ -71,7 +71,7 @@
               "calculationOfFreightCosts": "",
               "code2": ""
             },
-            "buyer": "",
+            "buyer": "031531",
             "exchangeRate": null,
             "packageCount": 35,
             "supplier": {
@@ -87,7 +87,7 @@
                 "lineNumber": 1,
                 "item": {
                   "partNumber": "A4634234100",
-                  "partDescription": "Assy Disc BR463 Red EPB LH 20” 370x32 with CCC",
+                  "partDescription": "Assy Disc BR463 Red EPB LH 20\" 370x32 with CCC",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -101,8 +101,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 149.61054,
-                "lineValue": 49544.19,
+                "price": 129.02,
+                "lineValue": 49543.68,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -110,7 +110,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -122,8 +122,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -136,7 +136,7 @@
                 "lineNumber": 2,
                 "item": {
                   "partNumber": "A4634234200",
-                  "partDescription": "Assy Disc BR463 Red EPB RH 20” 370x32 with CCC",
+                  "partDescription": "Assy Disc BR463 Red EPB RH 20\" 370x32 with CCC",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -150,8 +150,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 129.85585,
-                "lineValue": 49864.65,
+                "price": 129.86,
+                "lineValue": 49866.24,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -159,7 +159,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -171,8 +171,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -199,8 +199,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 79.85,
-                "lineValue": 25552,
+                "price": 78.94,
+                "lineValue": 25260.8,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -208,7 +208,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -220,8 +220,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -248,8 +248,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 80.69,
-                "lineValue": 46477.44,
+                "price": 79.78,
+                "lineValue": 45953.28,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -257,7 +257,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -269,8 +269,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -283,7 +283,7 @@
                 "lineNumber": 5,
                 "item": {
                   "partNumber": "A4654230397",
-                  "partDescription": "Assy Disc BR465 Black EPB LH 20” 370x32 KASSEL",
+                  "partDescription": "Assy Disc BR465 Black EPB LH 20\" 370x32 KASSEL",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -297,8 +297,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 146.119,
-                "lineValue": 56109.7,
+                "price": 145.08,
+                "lineValue": 55710.72,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -306,7 +306,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -318,8 +318,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
@@ -332,7 +332,7 @@
                 "lineNumber": 6,
                 "item": {
                   "partNumber": "A4654230497",
-                  "partDescription": "Assy Disc BR465 Black EPB RH 20” 370x32 KASSEL",
+                  "partDescription": "Assy Disc BR465 Black EPB RH 20\" 370x32 KASSEL",
                   "productGroup": "",
                   "productCategory": "",
                   "usageType": "",
@@ -346,8 +346,8 @@
                 "reportingQuantityUom": "",
                 "netWeight": null,
                 "grossWeight": null,
-                "price": 147.059,
-                "lineValue": 28235.33,
+                "price": 146.02,
+                "lineValue": 28035.84,
                 "countryOfOrigin": "MX",
                 "prefCountryOfOrigin": "MX",
                 "customsProcedure": "",
@@ -355,7 +355,7 @@
                 "transactionType": "",
                 "prefRequestCode": "",
                 "stockType": "",
-                "deliveryNote": "84141596",
+                "deliveryNote": "03153102",
                 "documents": {
                   "document": [
                     {
@@ -367,8 +367,8 @@
                       "docAvailableFlag": "true"
                     },
                     {
-                      "docNo": "028375",
-                      "docDate": "2026-08-19T00:00:00.000Z",
+                      "docNo": "HLCUME32607RBVP7",
+                      "docDate": "",
                       "docValidFrom": "",
                       "docType": "7HHF",
                       "docCategory": "4",
