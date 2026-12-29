@@ -1,711 +1,338 @@
 {
-    "importShipmentMessage": {
-        "messageDetail": {
-            "actionCode": {
-                "code": "DI"
-            },
-            "messageId": "26DE531096823549J0",
-            "partyId": "P_26DE531096823549J0",
-            "sequenceNum": 1,
-            "transactionId": "26DE531096823549J0_TID"
-        },
-        "metadata": {
-            "connectionId": "MICWebService",
-            "dateTime": "2026-12-29T06:04:13.3992322Z",
-            "partnerId": "COMMON"
-        },
-        "importShipment": {
-            "shipment": {
-                "company": "",
-                "plant": "69",
-                "shipmentId": "26DE531096823549J0",
-                "shipmentHead": {
-                    "shipmentType": "E",
-                    "customsDate": "2026-08-20T00:00:00.000Z",
-                    "grossWeight": 14693.15,
-                    "dispatchCountry": "MX",
-                    "destinationPlace": "",
-                    "destinationRegion": "06",
-                    "motInland": {
-                        "motMode": "3",
-                        "motVehicle": ""
-                    },
-                    "containerIndicator": "1",
-                    "container": {
-                        "containerNumber": "HAMU3869590"
-                    },
-                    "freight": {
-                        "frtAmount": null,
-                        "frtEuNational": null,
-                        "frtInternational": null,
-                        "frtProRating": ""
-                    },
-                    "insurance": {
-                        "insAmount": null,
-                        "insProRating": ""
-                    },
-                    "period": "202608",
-                    "countryDestination": "DE",
-                    "motBorder": {
-                        "motMode": "1",
-                        "meansOfTransport": "02",
-                        "motCountry": "DE",
-                        "motVehicle": ""
-                    }
-                }
-            },
-            "invoice": [
-                {
-                    "invoiceNumber": "84141596",
-                    "invoiceVersion": "",
-                    "invoiceDate": "2026-06-30T00:00:00.000Z",
-                    "invoiceHead": {
-                        "invoiceType": "I",
-                        "grossWeight": null,
-                        "netWeight": null,
-                        "invoiceValue": 255783.31,
-                        "invoiceCurrency": "USD",
-                        "deliveryTerms": {
-                            "code": "DAP",
-                            "desc": "CUSTOMER",
-                            "calculationOfFreightCosts": "",
-                            "code2": ""
-                        },
-                        "buyer": "",
-                        "exchangeRate": null,
-                        "packageCount": 35,
-                        "supplier": {
-                            "addrNo": "015438872"
-                        },
-                        "seller": {
-                            "addrNo": "015438872"
-                        }
-                    },
-                    "invoiceLines": {
-                        "line": [
-                            {
-                                "lineNumber": 1,
-                                "item": {
-                                    "partNumber": "A4634234100",
-                                    "partDescription": "Assy Disc BR463 Red EPB LH 20\" 370X32 with CCC",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 129.02134,
-                                "lineValue": 49544.19,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 2,
-                                "item": {
-                                    "partNumber": "A4634234200",
-                                    "partDescription": "Assy Disc BR463 Red EPB RH 20\" 370X32 with CCC",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 129.85585,
-                                "lineValue": 49864.65,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 3,
-                                "item": {
-                                    "partNumber": "A4654230197",
-                                    "partDescription": "Assy Disc BR465 EPB AMG 345x22 LH with retractor",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 320,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 79.85,
-                                "lineValue": 25552,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 4,
-                                "item": {
-                                    "partNumber": "A4654230297",
-                                    "partDescription": "Assy Disc BR465 EPB AMG 345x22 RH with retractor",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 576,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 80.69,
-                                "lineValue": 46477.44,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 5,
-                                "item": {
-                                    "partNumber": "A4654230397",
-                                    "partDescription": "Assy Disc BR465 Black EPB LH 20\" 370x32 KASSEL",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 146.119,
-                                "lineValue": 56109.7,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 6,
-                                "item": {
-                                    "partNumber": "A4654230497",
-                                    "partDescription": "Assy Disc BR465 Black EPB RH 20\" 370x32 KASSEL",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 192,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 147.059,
-                                "lineValue": 28235.33,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "MX",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "S610078151",
-                                            "docDate": "2016-08-19T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            }
-                        ]
-                    }
-                },
-                {
-                    "invoiceNumber": "84141596",
-                    "invoiceVersion": "",
-                    "invoiceDate": "2026-06-30T00:00:00.000Z",
-                    "invoiceHead": {
-                        "invoiceType": "I",
-                        "grossWeight": 14693.15,
-                        "netWeight": 12565.77,
-                        "invoiceValue": 255783.3,
-                        "invoiceCurrency": "USD",
-                        "deliveryTerms": {
-                            "code": "DAP",
-                            "desc": "CUSTOMER",
-                            "calculationOfFreightCosts": "",
-                            "code2": ""
-                        },
-                        "buyer": "",
-                        "exchangeRate": null,
-                        "packageCount": 35,
-                        "supplier": {
-                            "addrNo": "015438872"
-                        },
-                        "seller": {
-                            "addrNo": "015438872"
-                        }
-                    },
-                    "invoiceLines": {
-                        "line": [
-                            {
-                                "lineNumber": 1,
-                                "item": {
-                                    "partNumber": "A4634234100",
-                                    "partDescription": "Assy Disc BR463 Red EPB LH 20\" 370x32 with CCC",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 129.02134,
-                                "lineValue": 49544.19,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 2,
-                                "item": {
-                                    "partNumber": "A4634234200",
-                                    "partDescription": "Assy Disc BR463 Red EPB RH 20\" 370x32 with CCC",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 129.85585,
-                                "lineValue": 49864.65,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 3,
-                                "item": {
-                                    "partNumber": "A4654230197",
-                                    "partDescription": "Assy Disc BR465 EPB AMG 345x22 LH with retractor",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 320,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 79.85,
-                                "lineValue": 25552,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 4,
-                                "item": {
-                                    "partNumber": "A4654230297",
-                                    "partDescription": "Assy Disc BR465 EPB AMG 345x22 RH with retractor",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 576,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 80.69,
-                                "lineValue": 46477.44,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 5,
-                                "item": {
-                                    "partNumber": "A4654230397",
-                                    "partDescription": "Assy Disc BR465 Black EPB LH 20\" 370x32 KASSEL",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 384,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 146.119,
-                                "lineValue": 56109.7,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            },
-                            {
-                                "lineNumber": 6,
-                                "item": {
-                                    "partNumber": "A4654230497",
-                                    "partDescription": "Assy Disc BR465 Black EPB RH 20\" 370x32 KASSEL",
-                                    "productGroup": "",
-                                    "productCategory": "",
-                                    "usageType": "",
-                                    "tariffCode": {
-                                        "hsCode": "870830"
-                                    }
-                                },
-                                "quantity": 192,
-                                "quantityUom": "ST",
-                                "reportingQuantity": null,
-                                "reportingQuantityUom": "",
-                                "netWeight": null,
-                                "grossWeight": null,
-                                "price": 147.059,
-                                "lineValue": 28235.32,
-                                "countryOfOrigin": "MX",
-                                "prefCountryOfOrigin": "",
-                                "customsProcedure": "",
-                                "statisticalCode": "",
-                                "transactionType": "",
-                                "prefRequestCode": "",
-                                "stockType": "",
-                                "deliveryNote": "84141596",
-                                "documents": {
-                                    "document": [
-                                        {
-                                            "docNo": "QRO10078151",
-                                            "docDate": "2026-07-16T00:00:00.000Z",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        },
-                                        {
-                                            "docNo": "HLCUME32607RBVP7",
-                                            "docDate": "",
-                                            "docValidFrom": "",
-                                            "docType": "7HHF",
-                                            "docCategory": "4",
-                                            "docAvailableFlag": "true"
-                                        }
-                                    ]
-                                }
-                            }
-                        ]
-                    }
-                }
-            ]
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE531096823549J0",
+      "partyId": "P_26DE531096823549J0",
+      "sequenceNum": 1,
+      "transactionId": "26DE531096823549J0_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-29T06:46:05.1561517Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "",
+        "plant": "69",
+        "shipmentId": "26DE531096823549J0",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-20T00:00:00.000Z",
+          "grossWeight": 14693.15,
+          "dispatchCountry": "MX",
+          "destinationPlace": "",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "PGR 768JD / PCR 25NW9"
+          },
+          "containerIndicator": "1",
+          "container": {
+            "containerNumber": "HAMU3869590"
+          },
+          "freight": {
+            "frtAmount": null,
+            "frtEuNational": null,
+            "frtInternational": null,
+            "frtProRating": ""
+          },
+          "insurance": {
+            "insAmount": null,
+            "insProRating": ""
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "",
+            "motVehicle": ""
+          }
         }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "84141596",
+          "invoiceVersion": "",
+          "invoiceDate": "2026-06-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14693.15,
+            "netWeight": 12565.77,
+            "invoiceValue": 255783.31,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "",
+              "code2": ""
+            },
+            "buyer": "",
+            "exchangeRate": null,
+            "packageCount": 35,
+            "supplier": {
+              "addrNo": "15438872"
+            },
+            "seller": {
+              "addrNo": "15438872"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4634234100",
+                  "partDescription": "Assy Disc BR463 Red EPB LH 20\" 370x32 with CCC",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 129.02,
+                "lineValue": 49543.68,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A4634234200",
+                  "partDescription": "Assy Disc BR463 Red EPB RH 20\" 370x32 with CCC",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 129.86,
+                "lineValue": 49866.24,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A4654230197",
+                  "partDescription": "Assy Disc BR465 EPB AMG 345x22 LH with retractor",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 320,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 78.94,
+                "lineValue": 25260.8,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A4654230297",
+                  "partDescription": "Assy Disc BR465 EPB AMG 345x22 RH with retractor",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 576,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 79.78,
+                "lineValue": 45953.28,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A4654230397",
+                  "partDescription": "Assy Disc BR465 Black EPB LH 20\" 370x32 KASSEL",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 145.08,
+                "lineValue": 55710.72,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A4654230497",
+                  "partDescription": "Assy Disc BR465 Black EPB RH 20\" 370x32 KASSEL",
+                  "productGroup": "",
+                  "productCategory": "",
+                  "usageType": "",
+                  "tariffCode": {
+                    "hsCode": "870830"
+                  }
+                },
+                "quantity": 192,
+                "quantityUom": "ST",
+                "reportingQuantity": null,
+                "reportingQuantityUom": "",
+                "netWeight": null,
+                "grossWeight": null,
+                "price": 146.02,
+                "lineValue": 28035.84,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "",
+                "statisticalCode": "",
+                "transactionType": "",
+                "prefRequestCode": "",
+                "stockType": "",
+                "deliveryNote": "84141596",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "QRO10078151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docValidFrom": "",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
     }
+  }
 }
